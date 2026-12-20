@@ -1,0 +1,20 @@
+{
+  "_note": "SAMPLE DATA for the exercise. Replace with your own local authority's real term dates, bank holidays and school-day times before relying on it.",
+  "school_day": {"start": "08:45", "end": "15:30"},
+  "breaks": [
+    {"name": "Morning break", "start": "10:30", "end": "10:45"},
+    {"name": "Lunch", "start": "12:15", "end": "13:15"},
+    {"name": "Afternoon break", "start": "14:15", "end": "14:25"}
+  ],
+  "terms": [
+    {"name": "Summer term 2027 (sample)", "start": "2027-04-12", "end": "2027-07-21"}
+  ],
+  "closures": [
+    {"name": "Early May bank holiday", "date": "2027-05-03"},
+    {"name": "Spring bank holiday", "date": "2027-05-31"},
+    {"name": "INSET day (sample)", "date": "2027-07-02"}
+  ],
+  "half_terms": [
+    {"name": "Summer half term", "start": "2027-05-31", "end": "2027-06-04"}
+  ]
+}
