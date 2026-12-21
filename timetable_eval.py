@@ -15,6 +15,8 @@ Run it
   python timetable_eval.py --mock       runs all 10 tests with a built-in fake model
   python timetable_eval.py              runs all 10 tests against Claude (needs an API key)
   python timetable_eval.py --only 4     runs one test case
+  python timetable_eval.py --models claude-sonnet-5-5,claude-opus-5-5 --runs 3
+                                        compares two models: score, consistency, speed, cost
 """
 import argparse
 import json
@@ -23,6 +25,8 @@ import re
 import sys
 from datetime import date, timedelta
 from pathlib import Path
+
+import metrics
 
 HERE = Path(__file__).resolve().parent
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
@@ -234,16 +238,7 @@ Return JSON only, with no other text, in this shape:
 
 
 def call_claude(prompt):
-    try:
-        import anthropic
-    except ImportError:
-        sys.exit("Install the SDK first:  pip install anthropic")
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("Set your key first (see README.md): ANTHROPIC_API_KEY is empty.")
-    client = anthropic.Anthropic()
-    reply = client.messages.create(model=MODEL, max_tokens=16000,
-                                   messages=[{"role": "user", "content": prompt}])
-    return "".join(block.text for block in reply.content if block.type == "text")
+    return metrics.call_model(prompt, MODEL, 16000)
 
 
 def parse_json(text):
@@ -382,6 +377,13 @@ def selftest(cal):
         out["sessions"].remove(first_lesson(out))
     scenario("a lesson missing from a week", 1, drop_lesson, "lessons_per_week")
 
+    def extra_lesson(out):
+        s = first_lesson(out)
+        out["sessions"].append({"date": s["date"], "start": "15:00",
+                                "end": hhmm(mins("15:00") + cases[1]["minutes"]),
+                                "type": "lesson", "title": "One lesson too many"})
+    scenario("one lesson too many in a week", 1, extra_lesson, "lessons_per_week")
+
     def outside_term(out):
         out["sessions"].append({"date": "2027-08-03", "start": "09:00", "end": "09:45",
                                 "type": "lesson", "title": "Summer holiday"})
@@ -411,14 +413,55 @@ def selftest(cal):
     return failures
 
 
+def compare_models(cal, models, runs, only):
+    """Run every case `runs` times on each model and compare score, consistency, speed and cost."""
+    global MODEL
+    summary = {}
+    for model in models:
+        MODEL = model
+        print(f"\n=== {model} ===")
+        rows = []
+        for case in CASES:
+            if only and case["id"] != only:
+                continue
+            for run in range(1, runs + 1):
+                with metrics.Recorder() as rec:
+                    problems, output = run_case(cal, case, claude_generate)
+                ok = not problems
+                rows.append({"case": case["id"], "run": run, "pass": ok,
+                             "problems": problems, "metrics": rec.as_dict()})
+                print(f"  Test {case['id']:>2} run {run}: {'PASS' if ok else 'FAIL'}  {case['name']}")
+                for check, items in problems.items():
+                    print(f"      - {check}: {items[0]}")
+        patterns = {}
+        for r in rows:
+            patterns.setdefault(r["case"], []).append(r["pass"])
+        summary[model] = {"passed": sum(r["pass"] for r in rows), "total": len(rows),
+                          "consistency": metrics.consistency(patterns),
+                          "speed_cost": metrics.aggregate(model, rows), "rows": rows}
+    print("\nComparison")
+    for model, m in summary.items():
+        cons = m["consistency"]
+        print(f"  {model}: {m['passed']} of {m['total']} runs passed | consistency "
+              + (f"{cons:.0%}" if cons is not None else "n/a (use --runs 2 or more)"))
+        print("    " + metrics.describe(m["speed_cost"]))
+    (HERE / "timetable_compare.json").write_text(json.dumps(summary, indent=2, default=str))
+    return summary
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--selftest", action="store_true", help="test the checker, no API key")
     parser.add_argument("--mock", action="store_true", help="use the built-in fake model")
     parser.add_argument("--only", type=int, help="run a single test case by number")
+    parser.add_argument("--models", help="compare models, comma-separated, e.g. claude-sonnet-5-5,claude-opus-5-5")
+    parser.add_argument("--runs", type=int, default=1, help="with --models: runs per test (default 1)")
     args = parser.parse_args()
     cal = load_calendar()
+    if args.models:
+        compare_models(cal, [m.strip() for m in args.models.split(",")], args.runs, args.only)
+        return
     if args.selftest:
         sys.exit(1 if selftest(cal) else 0)
     generate = mock_generate if args.mock else claude_generate

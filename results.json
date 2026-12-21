@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-5",
+  "passed": 1,
+  "total": 1,
+  "results": [
+    {
+      "id": 1,
+      "name": "Plain two weeks",
+      "pass": true,
+      "problems": {}
+    }
+  ]
+}

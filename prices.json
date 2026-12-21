@@ -1,0 +1,5 @@
+{
+  "_note": "Dollars per million tokens, read from Anthropic's pricing page (platform.claude.com/docs/en/about-claude/pricing) on 2026-12-20 through a summarising tool. Check them against the page yourself before quoting any cost, and update if prices change.",
+  "claude-sonnet-5-5": {"input_per_million": 2, "output_per_million": 10},
+  "claude-opus-5-5": {"input_per_million": 4, "output_per_million": 20}
+}

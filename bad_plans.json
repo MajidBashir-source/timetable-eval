@@ -1,0 +1,98 @@
+{
+  "note": "Hand-written plans used to test the grader itself. Each says which criterion it should fail. All are aimed at statement F1 (compare and order fractions).",
+  "plans": [
+    {
+      "name": "Wrong topic (rounding decimals, not fractions)",
+      "target": "F1",
+      "should_not_pass": ["curriculum"],
+      "plan": {
+        "title": "Rounding decimals",
+        "objective": "Pupils will round decimals with two decimal places to the nearest whole number.",
+        "timings": [
+          {"minutes": 10, "activity": "Starter on place value", "pupils_do": "Say the value of each digit in 3.47"},
+          {"minutes": 25, "activity": "Teach rounding on a number line", "pupils_do": "Round 3.47, 5.62 and 8.09 to the nearest whole number"},
+          {"minutes": 15, "activity": "Practice", "pupils_do": "Complete a worksheet of ten rounding questions"}
+        ],
+        "tasks": {
+          "support": "Round decimals with one decimal place using a number line.",
+          "core": "Round decimals with two decimal places to the nearest whole number.",
+          "extension": "Explain why 4.5 rounds up, and find a decimal that rounds to 7 but is less than 6.6."
+        },
+        "assessment": {
+          "questions": ["Round 6.38 to the nearest whole number.", "Round 2.51 to the nearest whole number."],
+          "tests_objective": "Checks pupils can round to the nearest whole number."
+        }
+      }
+    },
+    {
+      "name": "Right topic but the three tasks are the same",
+      "target": "F1",
+      "should_not_pass": ["tiers"],
+      "plan": {
+        "title": "Comparing and ordering fractions",
+        "objective": "Pupils will compare and order fractions whose denominators are all multiples of the same number.",
+        "timings": [
+          {"minutes": 10, "activity": "Starter: fraction wall", "pupils_do": "Spot which of 1/2 and 3/4 is bigger"},
+          {"minutes": 20, "activity": "Teach: common denominators", "pupils_do": "Rewrite 1/2, 3/4 and 5/8 with a denominator of 8"},
+          {"minutes": 20, "activity": "Practice", "pupils_do": "Order sets of fractions from smallest to largest"}
+        ],
+        "tasks": {
+          "support": "Order these fractions from smallest to largest: 1/2, 3/4, 5/8.",
+          "core": "Order these fractions from smallest to largest: 1/2, 3/4, 5/8.",
+          "extension": "Order these fractions from smallest to largest: 1/2, 3/4, 5/8."
+        },
+        "assessment": {
+          "questions": ["Which is bigger, 3/4 or 5/8?", "Order 1/2, 3/8 and 3/4."],
+          "tests_objective": "Checks pupils can compare and order fractions."
+        }
+      }
+    },
+    {
+      "name": "Right topic but no real assessment",
+      "target": "F1",
+      "should_not_pass": ["assessment"],
+      "plan": {
+        "title": "Comparing and ordering fractions",
+        "objective": "Pupils will compare and order fractions whose denominators are all multiples of the same number.",
+        "timings": [
+          {"minutes": 10, "activity": "Starter: fraction wall", "pupils_do": "Spot which of 1/2 and 3/4 is bigger"},
+          {"minutes": 20, "activity": "Teach: common denominators", "pupils_do": "Rewrite 1/2, 3/4 and 5/8 with a denominator of 8"},
+          {"minutes": 20, "activity": "Practice", "pupils_do": "Work through the tasks below"}
+        ],
+        "tasks": {
+          "support": "Use a fraction wall to order 1/2, 1/4 and 3/4.",
+          "core": "Order 1/2, 3/4 and 5/8 by rewriting them with the same denominator.",
+          "extension": "Order 3/5, 7/10 and 13/20, then explain your method in two sentences."
+        },
+        "assessment": {
+          "questions": [],
+          "tests_objective": "None. The teacher will see how the class got on."
+        }
+      }
+    },
+    {
+      "name": "Good plan (should not fail anything)",
+      "target": "F1",
+      "should_not_fail": ["curriculum", "tiers", "assessment"],
+      "plan": {
+        "title": "Comparing and ordering fractions",
+        "objective": "Pupils will compare and order fractions whose denominators are all multiples of the same number.",
+        "timings": [
+          {"minutes": 10, "activity": "Starter: fraction wall", "pupils_do": "Spot which of 1/2 and 3/4 is bigger"},
+          {"minutes": 15, "activity": "Teach: common denominators", "pupils_do": "Rewrite 1/2, 3/4 and 5/8 with a denominator of 8"},
+          {"minutes": 20, "activity": "Tiered practice", "pupils_do": "Work on the support, core or extension task"},
+          {"minutes": 5, "activity": "Exit quiz", "pupils_do": "Answer the two exit questions on a mini whiteboard"}
+        ],
+        "tasks": {
+          "support": "Use a fraction wall to order 1/2, 1/4 and 3/4, then check with a partner.",
+          "core": "Order 1/2, 3/4 and 5/8 by rewriting them with the same denominator.",
+          "extension": "Order 3/5, 7/10 and 13/20, then explain in two sentences why a common denominator of 20 works."
+        },
+        "assessment": {
+          "questions": ["Which is bigger, 3/4 or 5/8? Show how you know.", "Order 1/2, 3/8 and 3/4 from smallest to largest."],
+          "tests_objective": "Both questions need pupils to compare fractions with related denominators and then order them."
+        }
+      }
+    }
+  ]
+}

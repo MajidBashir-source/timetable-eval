@@ -1,0 +1,270 @@
+{
+  "sessions": [
+    {
+      "date": "2027-05-24",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "What Is Persuasive Writing?"
+    },
+    {
+      "date": "2027-05-24",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-24",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-24",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-25",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Spotting Persuasive Techniques"
+    },
+    {
+      "date": "2027-05-25",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-25",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-25",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-26",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Emotive Language and Powerful Words"
+    },
+    {
+      "date": "2027-05-26",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-26",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-26",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-27",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Planning a Persuasive Speech"
+    },
+    {
+      "date": "2027-05-27",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-27",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-27",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-28",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-28",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-28",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Opening Hooks and Strong Claims"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Facts, Opinions and Evidence"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Drafting a Persuasive Letter"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "09:00",
+      "end": "09:30",
+      "type": "lesson",
+      "title": "Edit, Improve and Present"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    }
+  ]
+}

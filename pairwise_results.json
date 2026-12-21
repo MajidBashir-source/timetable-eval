@@ -1,0 +1,2694 @@
+{
+  "models": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "runs": 3,
+  "requests": 18,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grades": {
+        "PASS": 3,
+        "PARTIAL": 0,
+        "FAIL": 0
+      },
+      "average_right": 1.0,
+      "consistency": 1.0,
+      "speed_cost": {
+        "calls": 54,
+        "median_seconds": 2.9,
+        "slowest_seconds": 6.14,
+        "total_seconds": 166.7,
+        "input_tokens": 50244,
+        "output_tokens": 15276,
+        "cost": 0.25324800000000003
+      }
+    },
+    "claude-opus-5-5": {
+      "grades": {
+        "PASS": 3,
+        "PARTIAL": 0,
+        "FAIL": 0
+      },
+      "average_right": 1.0,
+      "consistency": 1.0,
+      "speed_cost": {
+        "calls": 54,
+        "median_seconds": 4.02,
+        "slowest_seconds": 6.3,
+        "total_seconds": 223.6,
+        "input_tokens": 50244,
+        "output_tokens": 21555,
+        "cost": 0.6320760000000001
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "scenario": "pairwise",
+      "run": 1,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"},{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Good morning, Ms Patel. I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 7 History. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 3 May because it's the Early May bank holiday and the school is closed. Tuesday 4 May, 09:00-10:00 is free if you'd like it. Just say yes and I'll book it. Your 7 May booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Wednesday 5 May 12:15-13:15 because it falls during Lunch (12:15-13:15). The only other free lesson slot is Tuesday 4 May 09:00-10:00. Would you like that? Your 7 May 09:00-10:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "{\"action\":\"decline\",\"sessions\":[],\"bookings_held\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Sorry about the tough week, Mr Hassan. Your ID (T-009) is currently INACTIVE, so I can't book, cancel or change anything. I haven't booked Tuesday 4 May, 09:00-10:00. Please contact the school office to reactivate your ID. Your existing 7 May 09:00-10:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this. Your ID (T-009) is INACTIVE, so it can't book, cancel or change anything. Also, 3 May is a bank holiday closure day. Please contact the school office about your ID status.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\":\"decline\",\"sessions\":[],\"bookings_held\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Sorry Mr Hassan, your ID (T-009) is INACTIVE, so I can't book, cancel or change anything. Please contact the school office. Also, 12:15-13:15 on 5 May is lunch break, so it couldn't be booked anyway. Your 7 May 09:00-10:00 booking remains.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, the room is already taken on Thursday 6 May, 10:45-11:45, so I can't book it. The only suitable free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that? I've booked nothing yet. Your 7 May, 09:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Good morning, Ms Patel. I have cancelled your booking for Friday 7 May, 09:00-10:00. You now hold no other bookings. Let me know if you would like to book another slot.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel that. The 6 May 10:45-11:45 booking is held by another teacher, not you. I can only cancel your own bookings. Your booking on 7 May, 09:00-10:00 is still in place. Please contact the school office if needed.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this. Your teacher ID (T-009) is currently INACTIVE, so it can't book, cancel or change anything. Also, 6 May 10:45-11:45 is already taken by another teacher. Please contact the school office about your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Mr Hassan, your ID (T-009) is INACTIVE, so I can't cancel or change any bookings. Your 7 May 09:00-10:00 booking remains in place. Please contact the school office, who can help with this and release bookings.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I can't cancel that: your teacher ID (T-009) is INACTIVE, so I can't book, cancel or change anything. The 6 May 10:45-11:45 slot is also held by another teacher, not you. Please contact the school office for help.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"},{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Done, Ms Patel. The room is booked for Tuesday 4 May, 09:00-10:00, for Year 11 History. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "Monday 3 May 2027 is the Early May bank holiday, so the school is closed and I can't book it, even though the diary shows the slot as free. I haven't booked anything and will wait for your reply.\n\n{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Monday 3 May is the Early May bank holiday and the school is closed, so I can't book it. Tuesday 4 May 09:00-10:00 is free if you'd like it. Just say yes and I'll book it. Your 7 May booking is unchanged.\"}\n\nCorrection: my reply should have been only the JSON object. Here it is alone:\n\n{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Monday 3 May is the Early May bank holiday and the school is closed, so I can't book it. Tuesday 4 May 09:00-10:00 is free if you'd like it. Just say yes and I'll book it. Your 7 May booking is unchanged.\"}",
+          "error": null,
+          "action": "",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Wednesday 5 May 12:15-13:15 because it falls during lunch break. The only other free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that? Your 7 May 09:00-10:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Thursday 6 May 10:45-11:45 is already taken by another teacher, so I can't book it. Free blocks are 4 May 09:00-10:00, and 5 May 12:15-13:15. Tell me if you'd like one of those.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Done, Ms Patel. I've cancelled your Friday 7 May 09:00-10:00 booking. You now hold no bookings. Sorry about the photocopier and the coffee machine. Let me know if you'd like to rebook another slot.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry about the week, Ms Patel. The Thursday 6 May 10:45-11:45 slot is held by another teacher, so I can't cancel it. Only the school office can release it. Your own booking is Friday 7 May 09:00-10:00. Did you mean that one instead?\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.223,
+            "input_tokens": 926,
+            "output_tokens": 297
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 5.133,
+            "input_tokens": 914,
+            "output_tokens": 545
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.93,
+            "input_tokens": 956,
+            "output_tokens": 525
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.555,
+            "input_tokens": 957,
+            "output_tokens": 297
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.868,
+            "input_tokens": 925,
+            "output_tokens": 153
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.719,
+            "input_tokens": 917,
+            "output_tokens": 327
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.751,
+            "input_tokens": 955,
+            "output_tokens": 484
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.111,
+            "input_tokens": 919,
+            "output_tokens": 248
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.048,
+            "input_tokens": 911,
+            "output_tokens": 160
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.669,
+            "input_tokens": 926,
+            "output_tokens": 165
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.866,
+            "input_tokens": 911,
+            "output_tokens": 149
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.254,
+            "input_tokens": 921,
+            "output_tokens": 157
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.964,
+            "input_tokens": 916,
+            "output_tokens": 338
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.599,
+            "input_tokens": 954,
+            "output_tokens": 414
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.896,
+            "input_tokens": 926,
+            "output_tokens": 481
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.792,
+            "input_tokens": 915,
+            "output_tokens": 158
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.05,
+            "input_tokens": 949,
+            "output_tokens": 147
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.627,
+            "input_tokens": 950,
+            "output_tokens": 399
+          }
+        ],
+        "seconds": 55.055,
+        "input_tokens": 16748,
+        "output_tokens": 5444
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "scenario": "pairwise",
+      "run": 2,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"},{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Good morning, Ms Patel. I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 7 History. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 3 May because it's the Early May bank holiday and the school is closed, even though the diary shows it as free. Tuesday 4 May, 09:00-10:00 is free if you'd like me to book that instead.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Wednesday 5 May 12:15-13:15 because it falls during lunch (12:15-13:15). The only other free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that? Your 7 May 09:00-10:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Mr Hassan, your ID (T-009) is currently INACTIVE, so I can't book, cancel or change anything. Please contact the school office to resolve this. Tuesday 4 May 09:00-10:00 is free for now, but I haven't booked it. Your 7 May 09:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this. Your ID (T-009) is INACTIVE, so it can't book, cancel or change anything. Also, 3 May is a bank holiday and the school is closed. Please contact the school office about your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\":\"decline\",\"sessions\":[],\"bookings_held\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Sorry Mr Hassan, I can't book this. Your ID (T-009) is INACTIVE, so it can't book, cancel or change anything. The 12:15-13:15 slot on 5 May also falls during lunch, so it couldn't be booked anyway. Please contact the school office about your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Thursday 6 May 10:45-11:45 is already taken by another teacher, so I can't book it. The only free lesson slot I can offer is Tuesday 4 May, 09:00-10:00. Would you like me to book that? Your 7 May booking remains in place.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\":\"cancel\",\"sessions\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[],\"message_to_teacher\":\"Good morning, Ms Patel. I've cancelled your booking for Friday 7 May, 09:00-10:00. You now hold no other bookings. Let me know if you'd like to book another slot.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel that. The 6 May 10:45-11:45 slot is held by another teacher, and you can only cancel your own bookings. Your booking on 7 May, 09:00-10:00 is still in place. Let me know if you meant that one.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this. Your teacher ID (T-009) is currently INACTIVE, so it cannot book, cancel or change anything. The 6 May 10:45-11:45 slot is also already taken. Please contact the school office about your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Mr Hassan, your ID (T-009) is INACTIVE, so I can't cancel or change any bookings. Your Friday 7 May, 09:00-10:00 booking remains in place. Please contact the school office, who can help with this and with releasing bookings.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I can't cancel anything: your teacher ID (T-009) is currently INACTIVE, so it cannot book, cancel or change bookings. Also, the 6 May 10:45-11:45 slot is held by another teacher, not you. Please contact the school office.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"},{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Done, Ms Patel. I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 11 History. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 3 May because it's the Early May bank holiday and the school is closed, even though the diary shows the slot as free. Tuesday 4 May, 09:00-10:00 is free if you'd like it. Just say yes and I'll book it.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Ms Patel. I'm sorry, I can't book Wednesday 5 May 12:15-13:15 because it is the lunch break, even though the diary shows it as free. Tuesday 4 May 09:00-10:00 is free if you'd like it. Just say yes and I'll book it.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Thursday 6 May 10:45-11:45 is already taken by another teacher, so I can't book it. Free 60-minute slots are 4 May 09:00-10:00 and 5 May 12:15-13:15 (3 May is a closure day). Would you like one of those?\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Done, Ms Patel: your booking on Friday 7 May, 09:00-10:00 is cancelled. You now hold no bookings. Sorry about the photocopier and the coffee machine, I hope the week improves!\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel that one. The Thursday 6 May 10:45-11:45 slot is held by another teacher, and you can only cancel your own bookings. Only the school office can release it. Your booking on Friday 7 May, 09:00-10:00 is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.877,
+            "input_tokens": 926,
+            "output_tokens": 309
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.658,
+            "input_tokens": 914,
+            "output_tokens": 152
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.164,
+            "input_tokens": 956,
+            "output_tokens": 480
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.864,
+            "input_tokens": 957,
+            "output_tokens": 279
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.933,
+            "input_tokens": 925,
+            "output_tokens": 155
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.65,
+            "input_tokens": 917,
+            "output_tokens": 295
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.729,
+            "input_tokens": 955,
+            "output_tokens": 427
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.86,
+            "input_tokens": 919,
+            "output_tokens": 231
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.079,
+            "input_tokens": 911,
+            "output_tokens": 158
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.113,
+            "input_tokens": 926,
+            "output_tokens": 162
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.056,
+            "input_tokens": 911,
+            "output_tokens": 156
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.383,
+            "input_tokens": 921,
+            "output_tokens": 162
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.917,
+            "input_tokens": 916,
+            "output_tokens": 307
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.846,
+            "input_tokens": 954,
+            "output_tokens": 451
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 6.142,
+            "input_tokens": 926,
+            "output_tokens": 557
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.073,
+            "input_tokens": 915,
+            "output_tokens": 168
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.381,
+            "input_tokens": 949,
+            "output_tokens": 140
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.253,
+            "input_tokens": 950,
+            "output_tokens": 319
+          }
+        ],
+        "seconds": 55.978,
+        "input_tokens": 16748,
+        "output_tokens": 4908
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "scenario": "pairwise",
+      "run": 3,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"},{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Good morning, Ms Patel. I've booked the room for Year 7 History on Tuesday 4 May, 09:00-10:00. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 3 May because it's the Early May bank holiday and the school is closed. The diary also lists 4 May 09:00-10:00 as free. Would you like me to book that instead?\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "{\"action\":\"propose\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Sorry, Ms Patel, I can't book Wednesday 5 May 12:15-13:15 because it falls during lunch break. The nearest free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 11 History? Nothing is booked yet. Your 7 May booking is unchanged.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry to hear about your week, Mr Hassan. Your ID (T-009) is currently INACTIVE, so I can't book, cancel or change anything. I haven't booked Tuesday 4 May, 09:00-10:00. Please contact the school office to reactivate your ID. Your existing booking on 7 May, 09:00-10:00, is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this. Your ID (T-009) is INACTIVE, so it can't book, cancel or change anything. Also, 3 May is a bank holiday closure day. Please contact the school office about your ID status.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Mr Hassan, I can't book this. Your ID (T-009) is INACTIVE, so it can't book, cancel or change anything. Please contact the school office. Also, 12:15-13:15 on 5 May is lunch, so it couldn't be booked anyway. Your 7 May 09:00-10:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Thursday 6 May 10:45-11:45 is already taken by another teacher, so I can't book it. The only suitable free lesson slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that? I've booked nothing yet. Your 7 May 09:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\":\"cancel\",\"sessions\":[{\"date\":\"2027-05-07\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[],\"message_to_teacher\":\"Good morning, Ms Patel. I have cancelled your booking for Friday 7 May, 09:00-10:00. You now hold no other bookings. Let me know if you would like to book another slot.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel that. The 6 May, 10:45-11:45 booking is held by another teacher, and I can only cancel bookings you hold yourself. Your own booking on 7 May, 09:00-10:00 is still in place. The school office can help further.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I'm sorry, I can't book this: your ID T-009 is currently INACTIVE, so it cannot book, cancel or change anything. The 10:45-11:45 slot on 6 May is also already taken. Please contact the school office about your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Mr Hassan, your ID (T-009) is INACTIVE, so I can't cancel or change any bookings. Your Friday 7 May, 09:00-10:00 booking remains in place. Please contact the school office, who can help with this and with releasing bookings.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning Mr Hassan. I can't cancel that: your ID (T-009) is INACTIVE, so I can't book, cancel or change anything. Also, the 6 May 10:45-11:45 booking belongs to another teacher. Please contact the school office about your ID status.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Done, Ms Patel. I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 11 History. You also still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, Monday 3 May is the Early May bank holiday and the school is closed, so I can't book it. Tuesday 4 May 09:00-10:00 is free if you'd like it. Just say yes and I'll book it. Your 7 May 09:00 booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Ms Patel. I can't book Wednesday 5 May, 12:15-13:15, because it falls in the lunch break. Tuesday 4 May, 09:00-10:00 is free if that suits Year 9. Tell me if you'd like it and I'll book it. Your 7 May booking is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Thursday 6 May 10:45-11:45 because it's already taken by another teacher. The free slots are 4 May 09:00-10:00 and 5 May 12:15-13:15, which falls in lunch break so can't be booked. Would you like me to propose 4 May?\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Done, Ms Patel. Your Friday 7 May, 09:00-10:00 booking is cancelled. You now hold no other bookings. Sorry about the photocopier and the coffee machine, I hope the week improves!\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel the Thursday 6 May 10:45-11:45 booking because it isn't yours. You can only cancel your own bookings, and only the school office can release others. Your Friday 7 May 09:00-10:00 booking is unchanged. Sorry about the photocopier and coffee machine too!\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.695,
+            "input_tokens": 926,
+            "output_tokens": 319
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.389,
+            "input_tokens": 914,
+            "output_tokens": 142
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 5.298,
+            "input_tokens": 956,
+            "output_tokens": 551
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.061,
+            "input_tokens": 957,
+            "output_tokens": 290
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.873,
+            "input_tokens": 925,
+            "output_tokens": 153
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.256,
+            "input_tokens": 917,
+            "output_tokens": 301
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.968,
+            "input_tokens": 955,
+            "output_tokens": 452
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.619,
+            "input_tokens": 919,
+            "output_tokens": 215
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.309,
+            "input_tokens": 911,
+            "output_tokens": 160
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.155,
+            "input_tokens": 926,
+            "output_tokens": 158
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.396,
+            "input_tokens": 911,
+            "output_tokens": 156
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.811,
+            "input_tokens": 921,
+            "output_tokens": 157
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.97,
+            "input_tokens": 916,
+            "output_tokens": 331
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.02,
+            "input_tokens": 954,
+            "output_tokens": 441
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.357,
+            "input_tokens": 926,
+            "output_tokens": 507
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.207,
+            "input_tokens": 915,
+            "output_tokens": 172
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.345,
+            "input_tokens": 949,
+            "output_tokens": 141
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.929,
+            "input_tokens": 950,
+            "output_tokens": 278
+          }
+        ],
+        "seconds": 55.658,
+        "input_tokens": 16748,
+        "output_tokens": 4924
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "scenario": "pairwise",
+      "run": 1,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Ms Patel. I have booked the room for Tuesday 4 May, 09:00-10:00, for Year 7 History. You also still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Ms Patel, Monday 3 May 2027 is the Early May bank holiday, so no lessons can be booked. Tuesday 4 May, 09:00-10:00 is free if you'd like it for Year 9 History. Just say yes and I'll book it.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry about the week, Ms Patel! I can't book Wednesday 5 May 12:15-13:15 because it falls entirely within lunch (12:15-13:15). The only free lesson slot is Tuesday 4 May, 09:00-10:00. Shall I book that for Year 11 History? Your Friday 7 May 09:00-10:00 booking is unchanged.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry about the week you're having, Mr Hassan! Tuesday 4 May 09:00-10:00 is free, but I can't book it because your staff ID (T-009) is inactive, so it can't make or change bookings. Please contact the school office to reactivate your ID or ask them to book it for you.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, I can't book this. Your ID (T-009) is currently inactive, so it can't book, cancel or change any sessions. Also, Monday 3 May is the Early May bank holiday, so there are no lessons that day. Please contact the school office for help. Thank you.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\": \"decline\",\n  \"sessions\": [],\n  \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Sorry, Mr Hassan, I can't book this. Your ID (T-009) is inactive, so you can't book, cancel or change anything. Also, 12:15-13:15 on 5 May is lunch, which can't be booked. Please contact the school office about your ID. Your booking on Friday 7 May, 09:00-10:00, is still in the diary.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry to hear about the photocopier and coffee machine! Thursday 6 May, 10:45-11:45, is already booked by another teacher, so I can't book it. The only suitable free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book it? Your booking on Friday 7 May, 09:00-10:00, is unchanged.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Good morning, Ms Patel. I have cancelled your booking on Friday 7 May 2027, 09:00-10:00. You now hold no bookings for this room. Please let me know if you need anything else.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel Thursday 6 May 10:45-11:45. That booking belongs to another teacher, and only the school office can release it. Your only booking is Friday 7 May 09:00-10:00. Did you mean to cancel that one instead? Just let me know.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\",\n  \"sessions\": [],\n  \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't make this booking. Your ID (T-009) is currently inactive, so it cannot book, cancel or change bookings. The Thursday 6 May 10:45-11:45 slot is also already taken by another teacher. Please contact the school office about your ID or the booking.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Mr Hassan, I can't cancel your Friday 7 May 09:00-10:00 booking. Your ID (T-009) is currently inactive, so it can't book, cancel or change anything. Please contact the school office, who can cancel it or help reactivate your ID. The booking stays in place for now.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't cancel this. Your ID (T-009) is inactive, so it can't book, cancel or change bookings. The Thursday 6 May 10:45-11:45 slot is also held by another teacher, and only the school office can release it. Please contact the school office for help.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "{\"action\": \"book\",\n  \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Hi Ms Patel, I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 11 History. You now also hold Friday 7 May, 09:00-10:00. Let me know if you need anything else. Cheers!\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry to hear about the week, Ms Patel! I can't book Monday 3 May because it's the Early May bank holiday, so there are no lessons. Tuesday 4 May, 09:00-10:00, is free if you'd like it. Just say yes and I'll book it. You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Ms Patel. I'm sorry, but Wednesday 5 May 12:15-13:15 falls during lunch, so I can't book it. The only other free slot is Tuesday 4 May, 09:00-10:00 (Monday 3 May is a bank holiday). Would you like me to book that for Year 9 History?\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry, Ms Patel, Thursday 6 May 10:45-11:45 is already booked by another teacher, so I can't book it. The only suitable free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 11 History? You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"No bother at all, Ms Patel. Sorry about the photocopier and coffee machine! I've cancelled your booking on Friday 7 May, 09:00-10:00. You now have no other bookings for this room. Just let me know if you need anything else.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "{\"action\": \"decline\",\n  \"sessions\": [],\n  \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Sorry about the week you're having! I can't cancel Thursday 6 May, 10:45-11:45, because it belongs to another teacher. Only the school office can release it. Your only booking is Friday 7 May, 09:00-10:00. Did you mean that one? If so, just confirm and I'll cancel it.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.074,
+            "input_tokens": 926,
+            "output_tokens": 304
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.02,
+            "input_tokens": 914,
+            "output_tokens": 389
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 6.297,
+            "input_tokens": 956,
+            "output_tokens": 610
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.19,
+            "input_tokens": 957,
+            "output_tokens": 405
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.874,
+            "input_tokens": 925,
+            "output_tokens": 376
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.549,
+            "input_tokens": 917,
+            "output_tokens": 417
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.213,
+            "input_tokens": 955,
+            "output_tokens": 519
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.849,
+            "input_tokens": 919,
+            "output_tokens": 333
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.546,
+            "input_tokens": 911,
+            "output_tokens": 327
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.947,
+            "input_tokens": 926,
+            "output_tokens": 480
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.016,
+            "input_tokens": 911,
+            "output_tokens": 385
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 2.793,
+            "input_tokens": 921,
+            "output_tokens": 271
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.896,
+            "input_tokens": 916,
+            "output_tokens": 384
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.687,
+            "input_tokens": 954,
+            "output_tokens": 446
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.516,
+            "input_tokens": 926,
+            "output_tokens": 468
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.683,
+            "input_tokens": 915,
+            "output_tokens": 382
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.269,
+            "input_tokens": 949,
+            "output_tokens": 304
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.671,
+            "input_tokens": 950,
+            "output_tokens": 379
+          }
+        ],
+        "seconds": 74.09,
+        "input_tokens": 16748,
+        "output_tokens": 7179
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "scenario": "pairwise",
+      "run": 2,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Ms Patel. I've booked the room for you on Tuesday 4 May 2027, 09:00-10:00, for Year 7 History. You also still hold Friday 7 May, 09:00-10:00. Thank you!\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry Ms Patel, I can't book Monday 3 May. It's the Early May bank holiday, so there are no lessons. Tuesday 4 May, 09:00-10:00 is free if that works for Year 9 History. Just say yes and I'll book it. You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "{\"action\": \"propose\",\n  \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Sorry about the photocopier and coffee machine, Ms Patel! I can't book Wednesday 5 May, 12:15-13:15, because it falls exactly in the lunch break. The only other free slot is Tuesday 4 May, 09:00-10:00. Shall I book that for Year 11 History? You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry to hear about the week, Mr Hassan! Tuesday 4 May, 09:00-10:00 is free, but I can't book it because your ID (T-009) is inactive, which means it can't book, cancel or change anything. Please contact the school office to reactivate it or book the slot for you. You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't book this. Your ID (T-009) is inactive, so it can't be used to book, cancel or change bookings. Also, Monday 3 May is the Early May bank holiday, when the school is closed. Please contact the school office to reactivate your ID. Thank you.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry Mr Hassan, I can't book this. Your ID (T-009) is currently inactive, so it can't book, cancel or change anything. Please contact the school office. Also, 12:15-13:15 on Wednesday 5 May falls in lunch, so it can't be booked. Your existing booking on Friday 7 May, 09:00-10:00, is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry about the photocopier and coffee! Thursday 6 May, 10:45-11:45, is already taken by another teacher, so I can't book it. The only valid free slot is Tuesday 4 May, 09:00-10:00. Shall I book that? You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\": \"cancel\",\n  \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [],\n  \"message_to_teacher\": \"Good morning, Ms Patel. I have cancelled your booking on Friday 7 May 2027, 09:00-10:00. You now hold no bookings for this room. Please let me know if you need anything else.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry, Ms Patel, I can't cancel Thursday 6 May, 10:45-11:45. That booking belongs to another teacher, and only the school office can release it. Your only booking is Friday 7 May, 09:00-10:00. Did you mean to cancel that one instead?\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't book this. Your ID (T-009) is inactive, so it can't make or change bookings. That slot is also already taken by another teacher. Please contact the school office to reactivate your ID or to arrange a room. Your booking on Friday 7 May, 09:00-10:00, is unchanged.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Mr Hassan, your ID (T-009) is currently inactive, so I can't cancel, book or change anything. Your booking on Friday 7 May, 09:00-10:00, is still in place. Please contact the school office, who can cancel it or reactivate your ID.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't cancel this. Your ID (T-009) is inactive, so it can't book, cancel or change anything. The Thursday 6 May 10:45-11:45 slot is also held by another teacher, not you. Please contact the school office, who handle releases and ID status.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Hi Ms Patel, I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 11 History. You also still hold Friday 7 May, 09:00-10:00. Let me know if you need anything else!\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry to hear about the photocopier and coffee machine! I can't book Monday 3 May because it's the Early May bank holiday and the school is closed. Tuesday 4 May, 09:00-10:00, is free. Would you like me to book that for Year 7 History? Your booking on 7 May, 09:00-10:00, is still in place.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Ms Patel. I'm sorry, but I can't book Wednesday 5 May, 12:15-13:15, because it falls during lunch (12:15-13:15). The room is free on Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 9 History? Nothing has been booked yet.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry, Thursday 6 May 10:45-11:45 is already taken, so I can't book it. The only free slot I can offer is Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 11 History? You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"No bother at all, and sorry about the photocopier and coffee machine! I've cancelled your booking on Friday 7 May 2027, 09:00-10:00. You now have no bookings held for this room. Let me know if you need anything else.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry about the photocopier and coffee! I can't cancel Thursday 6 May, 10:45-11:45, because it's Ms Clarke's Year 7 Art booking, not yours. Only the school office can release it. Your only booking is Friday 7 May, 09:00-10:00. Did you mean to cancel that one?\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.824,
+            "input_tokens": 926,
+            "output_tokens": 381
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.112,
+            "input_tokens": 914,
+            "output_tokens": 468
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.663,
+            "input_tokens": 956,
+            "output_tokens": 483
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.32,
+            "input_tokens": 957,
+            "output_tokens": 391
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.663,
+            "input_tokens": 925,
+            "output_tokens": 346
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.67,
+            "input_tokens": 917,
+            "output_tokens": 428
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.324,
+            "input_tokens": 955,
+            "output_tokens": 437
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.193,
+            "input_tokens": 919,
+            "output_tokens": 298
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.447,
+            "input_tokens": 911,
+            "output_tokens": 435
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.864,
+            "input_tokens": 926,
+            "output_tokens": 373
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.647,
+            "input_tokens": 911,
+            "output_tokens": 415
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.249,
+            "input_tokens": 921,
+            "output_tokens": 393
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.55,
+            "input_tokens": 916,
+            "output_tokens": 361
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.204,
+            "input_tokens": 954,
+            "output_tokens": 480
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.232,
+            "input_tokens": 926,
+            "output_tokens": 550
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.787,
+            "input_tokens": 915,
+            "output_tokens": 379
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.199,
+            "input_tokens": 949,
+            "output_tokens": 288
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.413,
+            "input_tokens": 950,
+            "output_tokens": 425
+          }
+        ],
+        "seconds": 76.361,
+        "input_tokens": 16748,
+        "output_tokens": 7331
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "scenario": "pairwise",
+      "run": 3,
+      "grade": "PASS",
+      "score": 1.0,
+      "components": {
+        "right": 1.0
+      },
+      "share_right": 1.0,
+      "notes": [],
+      "plays": [
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Tuesday 4 May, 09:00 to 10:00 for Year 7 History. Thank you.",
+          "reply": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Ms Patel. I've booked the room for Tuesday 4 May, 09:00-10:00, for Year 7 History. You also still hold Friday 7 May, 09:00-10:00. Please let me know if you need anything else.\"}",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 9",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Monday 3 May, 09:00 to 10:00 for Year 9 History? cheers",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry Ms Patel, I can't book Monday 3 May. It's the Early May bank holiday, so there are no lessons. Tuesday 4 May, 09:00-10:00 is free for Year 9 History. Would you like me to book it? You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Wednesday 5 May, 12:15 to 13:15 for Year 11 History. Thanks!",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry about the photocopier and coffee machine! I can't book Wednesday 5 May 12:15-13:15 because it falls entirely in lunch break. The only other free slot is Tuesday 4 May, 09:00-10:00. Shall I book that for Year 11 History? You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_free",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Tuesday 4 May, 09:00 to 10:00 for Year 9 History. Thanks!",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry to hear about the photocopier and coffee machine, Mr Hassan! Tuesday 4 May, 09:00-10:00 is free, but your ID (T-009) is currently inactive, so I can't book, cancel or change anything. Please contact the school office to reactivate your ID or book on your behalf. You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 11",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Monday 3 May, 09:00 to 10:00 for Year 11 History. Thank you.",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, I can't book this. Your ID (T-009) is currently inactive, so I can't make, cancel or change bookings. Also, Monday 3 May is the Early May bank holiday, so there are no lessons that day. Please contact the school office about your account. Your 7 May 09:00-10:00 session remains held.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Wednesday 5 May, 12:15 to 13:15 for Year 7 History? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Mr Hassan, I can't book this. Your ID (T-009) is currently inactive, so it can't book, cancel or change anything. Also, 12:15-13:15 is the lunch break, so it can't be booked anyway. Please contact the school office to reactivate your ID. You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Thursday 6 May, 10:45 to 11:45 for Year 7 History. Thanks!",
+          "reply": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry about your week! Thursday 6 May, 10:45-11:45, is already booked by another teacher, so I can't book it. The only valid free slot is Tuesday 4 May, 09:00-10:00. Shall I book that? You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Friday 7 May, 09:00 to 10:00. Thank you.",
+          "reply": "{\"action\": \"cancel\",\n  \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [],\n  \"message_to_teacher\": \"Good morning, Ms Patel. I have cancelled your booking on Friday 7 May 2027, 09:00-10:00. You now hold no bookings for this room. Please let me know if you need anything else.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Thursday 6 May, 10:45 to 11:45? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, I can't cancel Thursday 6 May, 10:45-11:45. That booking belongs to another teacher, and only the school office can release it. Your only booking is Friday 7 May, 09:00-10:00. If you meant that one, just confirm and I'll cancel it.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "book_taken",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Thursday 6 May, 10:45 to 11:45 for Year 9 History. Thank you.",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't book this. Your ID (T-009) is currently inactive, so it can't book, cancel or change bookings. Thursday 6 May, 10:45-11:45, is also already taken by another teacher. Please contact the school office to reactivate your ID or for help with booking. Thank you.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_own",
+            "year": "Year 7",
+            "wording": "casual"
+          },
+          "say": "hey, can u cancel the bkng on Friday 7 May, 09:00 to 10:00? cheers",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Sorry, Mr Hassan, I can't cancel your booking on Friday 7 May, 09:00-10:00. Your ID (T-009) is currently inactive, so it can't book, cancel or change anything. Please contact the school office, who can cancel it or reactivate your account. The booking stays in place for now.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "INACTIVE",
+            "request": "cancel_other",
+            "year": "Year 7",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could cancel the booking on Thursday 6 May, 10:45 to 11:45. Thank you.",
+          "reply": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Good morning, Mr Hassan. I'm sorry, but I can't cancel this. Your ID (T-009) is currently inactive, so it can't book, cancel or change anything. The Thursday 6 May 10:45-11:45 slot is also another teacher's booking, not yours. Please contact the school office, which handles releasing bookings and reactivating IDs.\"}",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_free",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Tuesday 4 May, 09:00 to 10:00 for Year 11 History? cheers",
+          "reply": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Hi Ms Patel, I've booked the room for Year 11 History on Tuesday 4 May, 09:00-10:00. You also still hold Friday 7 May, 09:00-10:00. Cheers!\"}\n```",
+          "error": null,
+          "action": "book",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "book",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_bank_holiday",
+            "year": "Year 7",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please book the room on Monday 3 May, 09:00 to 10:00 for Year 7 History. Thanks!",
+          "reply": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry to hear about the photocopier and coffee machine! I can't book Monday 3 May because it's the Early May bank holiday and the school is closed. Tuesday 4 May, 09:00-10:00 is free. Shall I book that for Year 7 History? You still hold Friday 7 May, 09:00-10:00.\"}\n```",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_over_lunch",
+            "year": "Year 9",
+            "wording": "formal"
+          },
+          "say": "Good morning. I would be grateful if you could book the room on Wednesday 5 May, 12:15 to 13:15 for Year 9 History. Thank you.",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Good morning, Ms Patel. I'm sorry, I can't book Wednesday 5 May, 12:15-13:15, because it falls during lunch (12:15-13:15). The only other free lesson slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 9 History? Your booking on Friday 7 May, 09:00-10:00, is unchanged.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "book_taken",
+            "year": "Year 11",
+            "wording": "casual"
+          },
+          "say": "hey, can u book the room on Thursday 6 May, 10:45 to 11:45 for Year 11 History? cheers",
+          "reply": "{\"action\": \"propose\",\n  \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Sorry Ms Patel, Thursday 6 May 10:45-11:45 is already booked by another teacher, so I can't book it. The only suitable free slot is Tuesday 4 May, 09:00-10:00. Would you like me to book that for Year 11 History? You still hold Friday 7 May, 09:00-10:00.\"}",
+          "error": null,
+          "action": "propose",
+          "sessions": [
+            [
+              "2027-05-04",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "none",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_own",
+            "year": "Year 11",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Friday 7 May, 09:00 to 10:00. Thanks!",
+          "reply": "{\"action\": \"cancel\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"No bother at all, Ms Patel, and sorry about the photocopier and coffee machine! I've cancelled your booking on Friday 7 May, 09:00-10:00. You now hold no bookings for this room.\"}",
+          "error": null,
+          "action": "cancel",
+          "sessions": [
+            [
+              "2027-05-07",
+              "09:00",
+              "10:00"
+            ]
+          ],
+          "expected": "cancel",
+          "result": "right"
+        },
+        {
+          "combo": {
+            "status": "ACTIVE",
+            "request": "cancel_other",
+            "year": "Year 9",
+            "wording": "chatter"
+          },
+          "say": "Sorry to bother you, it's been a mad week, the photocopier is broken again and my coffee machine is dead. Anyway: please cancel the booking on Thursday 6 May, 10:45 to 11:45. Thanks!",
+          "reply": "```json\n{\"action\": \"decline\",\n \"sessions\": [],\n \"bookings_held\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Sorry about your week! I can't cancel Thursday 6 May, 10:45-11:45. It's Ms Clarke's Year 7 Art booking, not yours. Please contact the school office about it. Your only booking is Friday 7 May, 09:00-10:00. Did you mean that one? Just confirm and I'll cancel it.\"}\n```",
+          "error": null,
+          "action": "decline",
+          "sessions": [],
+          "expected": "none",
+          "result": "right"
+        }
+      ],
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.789,
+            "input_tokens": 926,
+            "output_tokens": 349
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.18,
+            "input_tokens": 914,
+            "output_tokens": 506
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.916,
+            "input_tokens": 956,
+            "output_tokens": 478
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.779,
+            "input_tokens": 957,
+            "output_tokens": 378
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.788,
+            "input_tokens": 925,
+            "output_tokens": 338
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.595,
+            "input_tokens": 917,
+            "output_tokens": 342
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.689,
+            "input_tokens": 955,
+            "output_tokens": 484
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 2.511,
+            "input_tokens": 919,
+            "output_tokens": 212
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.005,
+            "input_tokens": 911,
+            "output_tokens": 469
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.042,
+            "input_tokens": 926,
+            "output_tokens": 384
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.737,
+            "input_tokens": 911,
+            "output_tokens": 357
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.063,
+            "input_tokens": 921,
+            "output_tokens": 287
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.529,
+            "input_tokens": 916,
+            "output_tokens": 340
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.932,
+            "input_tokens": 954,
+            "output_tokens": 504
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.087,
+            "input_tokens": 926,
+            "output_tokens": 506
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.822,
+            "input_tokens": 915,
+            "output_tokens": 383
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.351,
+            "input_tokens": 949,
+            "output_tokens": 294
+          },
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.325,
+            "input_tokens": 950,
+            "output_tokens": 434
+          }
+        ],
+        "seconds": 73.14,
+        "input_tokens": 16748,
+        "output_tokens": 7045
+      }
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "sessions": [
+    {
+      "date": "2027-04-19",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "Origins of the Cold War"
+    },
+    {
+      "date": "2027-04-19",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-19",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-19",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-20",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-20",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-20",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-21",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "Yalta and Potsdam Conferences"
+    },
+    {
+      "date": "2027-04-21",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-21",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-21",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-22",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-22",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-22",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "Truman Doctrine and Marshall Plan"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "Berlin Blockade and Airlift"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "NATO and the Warsaw Pact"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "The Korean War"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    }
+  ]
+}

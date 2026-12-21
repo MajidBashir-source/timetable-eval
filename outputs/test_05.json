@@ -1,0 +1,242 @@
+{
+  "sessions": [
+    {
+      "date": "2027-06-07",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-07",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "09:00",
+      "end": "09:45",
+      "type": "lesson",
+      "title": "The Journey of a River: Source to Mouth"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-08",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-09",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "09:00",
+      "end": "09:45",
+      "type": "lesson",
+      "title": "River Features: Valleys, Meanders and Waterfalls"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-11",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-14",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-14",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-14",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-15",
+      "start": "09:00",
+      "end": "09:45",
+      "type": "lesson",
+      "title": "Erosion, Transport and Deposition"
+    },
+    {
+      "date": "2027-06-15",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-15",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-15",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-16",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-16",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-16",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-17",
+      "start": "09:00",
+      "end": "09:45",
+      "type": "lesson",
+      "title": "Rivers and People: Uses and Flooding"
+    },
+    {
+      "date": "2027-06-17",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-17",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-17",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-18",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-18",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-06-18",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    }
+  ]
+}

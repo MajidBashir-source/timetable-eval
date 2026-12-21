@@ -1,0 +1,14 @@
+{
+  "year_group": "Year 5",
+  "subject": "Maths",
+  "strand": "Fractions (including decimals and percentages)",
+  "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study",
+  "verified_against_source": false,
+  "note": "Written from the published Year 5 statutory wording but NOT yet compared word for word with the gov.uk page. Compare each statement with the page before relying on it, and change this flag to true when done.",
+  "statements": [
+    {"id": "F1", "text": "compare and order fractions whose denominators are all multiples of the same number"},
+    {"id": "F2", "text": "identify, name and write equivalent fractions of a given fraction, represented visually, including tenths and hundredths"},
+    {"id": "F3", "text": "recognise mixed numbers and improper fractions and convert from one form to the other"},
+    {"id": "F4", "text": "add and subtract fractions with the same denominator and denominators that are multiples of the same number"}
+  ]
+}

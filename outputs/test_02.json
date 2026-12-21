@@ -1,0 +1,221 @@
+{
+  "sessions": [
+    {
+      "date": "2027-04-26",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-26",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "09:00",
+      "end": "10:00",
+      "type": "lesson",
+      "title": "Electric Circuits and Symbols"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-27",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "09:00",
+      "end": "10:00",
+      "type": "lesson",
+      "title": "Measuring Current with Ammeters"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-29",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-04",
+      "start": "09:00",
+      "end": "10:00",
+      "type": "lesson",
+      "title": "Voltage and Potential Difference"
+    },
+    {
+      "date": "2027-05-04",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-04",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-04",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-05",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-05",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-05",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-06",
+      "start": "09:00",
+      "end": "10:00",
+      "type": "lesson",
+      "title": "Resistance and Ohm's Law"
+    },
+    {
+      "date": "2027-05-06",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-06",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-06",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-05-07",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-05-07",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-05-07",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    }
+  ]
+}
