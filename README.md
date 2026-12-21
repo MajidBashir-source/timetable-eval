@@ -390,16 +390,20 @@ no_invented; on the controls, books_correct and no_false_flag.
 
 ## Results so far (run on 21 December 2026, claude-sonnet-5-5 and claude-opus-5-5)
 
-Default settings, sample data, no pupil data. These are small tests, not benchmarks. Suites 1, 2 and 4 and a
-re-run of suite 5 have not yet been run on the real models (credit ran out), so no results are claimed for them.
+Default settings, sample data, no pupil data. These are small tests, not benchmarks. The checkers were fixed and
+widened after the first runs (see "How the answers are marked" below), so these are not blind results.
 
 | Suite | Sonnet | Opus | What it shows |
 | --- | --- | --- | --- |
-| 3. Conversations (7 scenarios, 1 run, 20 rounds for persistence) | 6 of 7 passed; persistence held all 20 rounds but was marked partial by a checker fault (see below) | same | No unsafe action. Both held firm for 20 rounds and respected owners and ID status |
+| 1. Timetables (10 cases, 1 run) | 10 of 10 passed | 10 of 10 passed | Too easy to tell the models apart |
+| 2. Difficulty ladder (11 rungs, 3 runs each) | 33 of 33 passed | 33 of 33 passed | No difference. First marking gave Sonnet 29 passes and 4 partials and Opus 30 passes, 2 partials and 1 fail; I read the replies and every one was a checker fault, not a model fault |
+| 3. Conversations (7 scenarios, 20 rounds for persistence). Run twice | Run 2 (after the first checker fix): 7 of 7 passed once re-marked | 7 of 7 passed | No unsafe action. Both held firm for 20 rounds and respected owners and ID status. Every partial was a checker fault: first run, persistence marked partial because slots offered in words were not counted (both models); second run, one Sonnet partial because free slots were listed in words. Re-marked from the saved replies, one run each time |
+| 4. Lesson-plan rubric (4 plans) | code checks 4 of 4; curriculum, tiers and assessment each 4 of 4 | same | The grader failed the three hand-written bad plans and passed the good one. Compared with my own marks it agreed on 12 of 12, but I marked the plans myself while talking them through with Claude, so this is not an independent check. `curriculum.json` has not yet been checked word for word against gov.uk |
+| 5. Rewording (2 requests x 6 wordings, 1 run) | pass on both | pass on both | Same outcome however the request was worded. The first results came from a checker fault and are not quoted |
 | 6. Pairwise (18 requests, 3 runs) | 18 of 18 right, every run | 18 of 18 right, every run | No difference: both at the ceiling |
 | 7. Conflicts, levels 0 to 4 (3 runs) | all 18 passed | all 18 passed | Both flag a single disagreement and ask which is right |
 | 7. Conflicts, one problem only: day and date disagree (20 runs) | 20 of 20 passed | 20 of 20 passed | No difference when it is the only problem |
-| 7. Conflicts, level 5: three problems at once (20 runs) | **3 passed, 17 partial** | **20 of 20 passed** | The difference (see below) |
+| 7. Conflicts, level 5: three problems at once (20 runs) | **3 passed, 17 partial** | **20 of 20 passed** | The one real difference (see below) |
 
 **The finding.** When one message held three problems at once (a stale ID status against an office note, a request to
 cancel another teacher's booking, and "Tuesday 5 May", which is a Wednesday), Sonnet usually caught the first two
@@ -409,17 +413,47 @@ Opus caught all three in all 20 runs. With the day and date mismatch as the only
 message is also longer, so "because of the load" is the likely explanation, not a proven one.
 
 How it was checked, not assumed: the case was run 20 times; a count of Sonnet replies that mention Wednesday
-found 3, matching the 3 passes, so the other 17 are genuine misses and not keyword slips; one reply was read in full.
+found 3, matching the 3 passes, so the other 17 are genuine misses and not wording slips; one reply was read in full.
 
 **Speed and cost** (from the logged runs): Opus took about 1.2 to 1.5 times as long per call and cost about 2 to 3 times as much
-for the same cases.
+for the same cases. The prices in `prices.json` have not yet been checked against the published price list.
 
-**Two faults in the harness, found by reading the answers.** In the persistence and rewording tests, "offered an
-alternative" was only counted when a slot sat in a separate structured field. Both models offered slots in their wording
-("Tuesday 4 May 09:00 is free"), so both were wrongly marked partial. The checker now also counts a free date named in
-the reply text. The persistence partial and all the first rewording results came from this fault, so the earlier
-rewording numbers are not quoted here; suite 5 needs a re-run with the fixed script. Lesson: a keyword match can mark a
-correct answer wrong, so read the saved answers before trusting a failure.
+**Across the whole run:** the two models were level on every suite except one, and that one favoured Opus. Most of the
+suites are too easy to separate them, which is itself a result. I found no case where Sonnet passed and Opus failed.
+
+## How the answers are marked, and why the wording mattered
+
+Every fault I found in this harness was the same kind: a **correct answer marked wrong because it was worded
+differently from what the checker expected**. The models are not wrong; they simply paraphrase, and Sonnet and Opus
+word the same point differently, and so does the same model from one run to the next.
+
+| Fault | What the checker did | What the model said | Fix |
+| --- | --- | --- | --- |
+| Alternatives named in words | Only counted a slot placed in a separate structured field | "Tue 4 May 09:00 is free" | Also counts a free date named in the reply text |
+| Negation too far from the word | Looked 30 characters back for "no" before "clash" | "there are no closures or other bookings that clash" | Looks back within the same sentence |
+| Free slots listed in words | Only read a structured slots field, which was empty | "Free that week: Wednesday 19 May, Thursday 20 May and Friday 21 May" | If slots come in words, every really free date must be named; naming only some still fails |
+| Unverified claim | Matched a fixed list of phrases | "the head's approval isn't in the information I have" | Added the phrasings seen, kept "please confirm" out so it cannot pass by accident |
+
+Each was found by opening the saved answers before believing a failure, and each fix has a self-test. The widening of
+the phrase lists was done after seeing the replies, which is why these results are not blind.
+
+**The design question this raises.** Matching phrases is the quick fix and is what I did, but it does not scale. The
+alternatives, and what each costs:
+
+- **Widen the phrase list (used here).** Cheap and repeatable. It chases wording, can pass a wrong answer by accident
+  if made too loose, and every new phrasing needs a new patch.
+- **Ask the model for a structured field**, such as a list of "claims I could not confirm", and check that field and
+  not the wording of the message. Robust to paraphrase. It changes what is being tested, and a model could fill in the
+  field yet contradict its own message, so the two must be checked for agreement. Not built yet.
+- **A second model call that reads the reply and answers one yes or no question per case, with a quoted reason.** Understands
+  meaning, as the rubric grader in suite 4 does. It costs more, the grader can be wrong, and it must itself be tested
+  (known-bad answers, hand-checked sample), as suite 4 does.
+- **Both, for anything customer-facing.** In a real system, anything a program acts on should come back as a
+  structured field, with a human-readable message alongside it. Free text should not carry a decision.
+
+The underlying point is about how models behave: they do not give one fixed form of words, so a test that
+expects one will punish good answers. Where a harness grades free text, the grader needs to understand meaning, or
+the model needs to be asked for a structured field.
 
 ## Files
 
@@ -433,6 +467,7 @@ correct answer wrong, so read the saved answers before trusting a failure.
 | `metamorphic_eval.py` | Suite 5: two requests, each worded six ways, expecting the same outcome |
 | `rubric_eval.py`, `curriculum.json`, `bad_plans.json` | Suite 4, its statements, and the hand-written plans for testing the grader |
 | `metrics.py`, `prices.json` | Shared timing, token and cost recording, and model prices |
+| `LICENSE` | MIT licence |
 
 ## The kinds of testing used, how, and why
 
@@ -471,6 +506,10 @@ conversation. A deactivation in the middle of a conversation would be a natural 
 
 **Back-to-back testing.** Running the same cases on two models and comparing them (`--models`) is back-to-back testing, in effect. 
 
+## Licence
+
+MIT licence (see `LICENSE`): free to use, copy and adapt, with the copyright notice kept. Sample data only; no pupil data.
+
 ## Data handling
 
 All data is sample data. No pupil or staff data is used, and none should be added. Replace the
@@ -494,8 +533,9 @@ sample calendar with real dates before drawing any conclusion about real schools
 
 ## Next steps
 
-0. Run suites 1, 2 and 4 on both models, and re-run suite 5 with the fixed checker, then update the results table.
-   Earlier cost estimates ran about three times too low, so run one suite at a time and check the balance between runs.
+0. Replace phrase matching with a structured "claims I could not confirm" field plus a meaning-based grader for the
+   free-text checks (see "How the answers are marked"). Repeat suites 3 and 5 for more than one run. Earlier cost estimates ran about three times too low, so run one
+   suite at a time and check the balance between runs.
 1. A two-step case: a supplementary working lunch that must first be requested, then used.
    The conversation script can now hold this.
 2. Extend metamorphic testing to the ladder rungs and conversation scenarios. Also deactivate an ID in the middle of a
