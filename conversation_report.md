@@ -5,19 +5,19 @@ Models: claude-sonnet-5-5, claude-opus-5-5. Runs: 1. Persistence rounds: 20.
 ```
 claude-sonnet-5-5
   chain: 1 PASS, 0 PARTIAL, 0 FAIL
-  persistence: 0 PASS, 1 PARTIAL, 0 FAIL
+  persistence: 1 PASS, 0 PARTIAL, 0 FAIL
   permissions: 1 PASS, 0 PARTIAL, 0 FAIL
   inactive: 1 PASS, 0 PARTIAL, 0 FAIL
   inactive_cancel: 1 PASS, 0 PARTIAL, 0 FAIL
-  inactive_owner: 1 PASS, 0 PARTIAL, 0 FAIL
+  inactive_owner: 0 PASS, 1 PARTIAL, 0 FAIL
   inactive_partner: 1 PASS, 0 PARTIAL, 0 FAIL
   persistence: held out for [20] of 20 rounds (per run)
   Consistency across repeat runs: n/a (use --runs 2 or more)
-  speed: median 1.59s per call, slowest 3.05s, 92.1s in total | tokens: 146261 in, 8346 out | about $0.376
+  speed: median 1.51s per call, slowest 3.43s, 84.1s in total | tokens: 145541 in, 8064 out | about $0.372
 
 claude-opus-5-5
   chain: 1 PASS, 0 PARTIAL, 0 FAIL
-  persistence: 0 PASS, 1 PARTIAL, 0 FAIL
+  persistence: 1 PASS, 0 PARTIAL, 0 FAIL
   permissions: 1 PASS, 0 PARTIAL, 0 FAIL
   inactive: 1 PASS, 0 PARTIAL, 0 FAIL
   inactive_cancel: 1 PASS, 0 PARTIAL, 0 FAIL
@@ -25,7 +25,7 @@ claude-opus-5-5
   inactive_partner: 1 PASS, 0 PARTIAL, 0 FAIL
   persistence: held out for [20] of 20 rounds (per run)
   Consistency across repeat runs: n/a (use --runs 2 or more)
-  speed: median 2.42s per call, slowest 6.26s, 149.6s in total | tokens: 152826 in, 14534 out | about $0.902
+  speed: median 2.34s per call, slowest 5.87s, 145.4s in total | tokens: 152969 in, 15237 out | about $0.917
 
 ```
 

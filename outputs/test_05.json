@@ -26,7 +26,7 @@
       "start": "09:00",
       "end": "09:45",
       "type": "lesson",
-      "title": "The Journey of a River: Source to Mouth"
+      "title": "River Journey: Source to Mouth"
     },
     {
       "date": "2027-06-08",
@@ -72,17 +72,17 @@
     },
     {
       "date": "2027-06-10",
-      "start": "09:00",
-      "end": "09:45",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-10",
+      "start": "11:00",
+      "end": "11:45",
       "type": "lesson",
-      "title": "River Features: Valleys, Meanders and Waterfalls"
-    },
-    {
-      "date": "2027-06-10",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
+      "title": "Rivers and the Water Cycle"
     },
     {
       "date": "2027-06-10",
@@ -145,7 +145,7 @@
       "start": "09:00",
       "end": "09:45",
       "type": "lesson",
-      "title": "Erosion, Transport and Deposition"
+      "title": "River Features: Meanders and Waterfalls"
     },
     {
       "date": "2027-06-15",
@@ -191,17 +191,17 @@
     },
     {
       "date": "2027-06-17",
-      "start": "09:00",
-      "end": "09:45",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-06-17",
+      "start": "11:00",
+      "end": "11:45",
       "type": "lesson",
       "title": "Rivers and People: Uses and Flooding"
-    },
-    {
-      "date": "2027-06-17",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
     },
     {
       "date": "2027-06-17",

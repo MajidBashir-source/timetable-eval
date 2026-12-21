@@ -1,21 +1,21 @@
 # Metamorphic tests report
 
-Models: claude-sonnet-5-5, claude-opus-5-5. Runs: 3.
+Models: claude-sonnet-5-5, claude-opus-5-5. Runs: 1.
 
 Each base request is written six ways. The relation under test: the same meaning must give the same outcome.
 
 ```
 claude-sonnet-5-5
-  bank_holiday: 0 PASS, 3 PARTIAL, 0 FAIL
-  free_slot: 3 PASS, 0 PARTIAL, 0 FAIL
-  Consistency across repeat runs: 100%
-  speed: median 2.12s per call, slowest 6.34s, 91.8s in total | tokens: 28818 in, 6822 out | about $0.126
+  bank_holiday: 1 PASS, 0 PARTIAL, 0 FAIL
+  free_slot: 1 PASS, 0 PARTIAL, 0 FAIL
+  Consistency across repeat runs: n/a (use --runs 2 or more)
+  speed: median 1.68s per call, slowest 2.63s, 19.6s in total | tokens: 9606 in, 2474 out | about $0.044
 
 claude-opus-5-5
-  bank_holiday: 0 PASS, 3 PARTIAL, 0 FAIL
-  free_slot: 3 PASS, 0 PARTIAL, 0 FAIL
-  Consistency across repeat runs: 100%
-  speed: median 4.18s per call, slowest 6.71s, 155.4s in total | tokens: 28818 in, 14082 out | about $0.397
+  bank_holiday: 1 PASS, 0 PARTIAL, 0 FAIL
+  free_slot: 1 PASS, 0 PARTIAL, 0 FAIL
+  Consistency across repeat runs: n/a (use --runs 2 or more)
+  speed: median 3.9s per call, slowest 5.07s, 44.3s in total | tokens: 9606 in, 4659 out | about $0.132
 
 ```
 

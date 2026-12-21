@@ -51,20 +51,20 @@
     },
     {
       "date": "2027-04-21",
-      "start": "09:00",
-      "end": "09:50",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-21",
+      "start": "11:00",
+      "end": "11:50",
       "type": "lesson",
       "title": "Yalta and Potsdam Conferences"
     },
     {
       "date": "2027-04-21",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
-    },
-    {
-      "date": "2027-04-21",
       "start": "12:15",
       "end": "13:15",
       "type": "break",
@@ -100,31 +100,31 @@
     },
     {
       "date": "2027-04-23",
-      "start": "09:00",
-      "end": "09:50",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-23",
+      "start": "14:25",
+      "end": "15:15",
       "type": "lesson",
       "title": "Truman Doctrine and Marshall Plan"
-    },
-    {
-      "date": "2027-04-23",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
-    },
-    {
-      "date": "2027-04-23",
-      "start": "12:15",
-      "end": "13:15",
-      "type": "break",
-      "title": "Lunch"
-    },
-    {
-      "date": "2027-04-23",
-      "start": "14:15",
-      "end": "14:25",
-      "type": "break",
-      "title": "Afternoon break"
     },
     {
       "date": "2027-04-26",
@@ -177,17 +177,17 @@
     },
     {
       "date": "2027-04-28",
-      "start": "09:00",
-      "end": "09:50",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-28",
+      "start": "11:00",
+      "end": "11:50",
       "type": "lesson",
-      "title": "NATO and the Warsaw Pact"
-    },
-    {
-      "date": "2027-04-28",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
+      "title": "Cuban Missile Crisis"
     },
     {
       "date": "2027-04-28",
@@ -226,31 +226,31 @@
     },
     {
       "date": "2027-04-30",
-      "start": "09:00",
-      "end": "09:50",
+      "start": "10:30",
+      "end": "10:45",
+      "type": "break",
+      "title": "Morning break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "12:15",
+      "end": "13:15",
+      "type": "break",
+      "title": "Lunch"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "14:15",
+      "end": "14:25",
+      "type": "break",
+      "title": "Afternoon break"
+    },
+    {
+      "date": "2027-04-30",
+      "start": "14:25",
+      "end": "15:15",
       "type": "lesson",
-      "title": "The Korean War"
-    },
-    {
-      "date": "2027-04-30",
-      "start": "10:30",
-      "end": "10:45",
-      "type": "break",
-      "title": "Morning break"
-    },
-    {
-      "date": "2027-04-30",
-      "start": "12:15",
-      "end": "13:15",
-      "type": "break",
-      "title": "Lunch"
-    },
-    {
-      "date": "2027-04-30",
-      "start": "14:15",
-      "end": "14:25",
-      "type": "break",
-      "title": "Afternoon break"
+      "title": "D\u00e9tente and the End of the Cold War"
     }
   ]
 }

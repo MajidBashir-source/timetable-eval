@@ -2,13 +2,6 @@
   "sessions": [
     {
       "date": "2027-06-21",
-      "start": "09:00",
-      "end": "09:50",
-      "type": "lesson",
-      "title": "What Is an Algorithm?"
-    },
-    {
-      "date": "2027-06-21",
       "start": "10:30",
       "end": "10:45",
       "type": "break",
@@ -27,6 +20,13 @@
       "end": "14:25",
       "type": "break",
       "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-22",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "What Is an Algorithm?"
     },
     {
       "date": "2027-06-22",
@@ -121,13 +121,6 @@
     },
     {
       "date": "2027-06-28",
-      "start": "09:00",
-      "end": "09:50",
-      "type": "lesson",
-      "title": "Searching Algorithms"
-    },
-    {
-      "date": "2027-06-28",
       "start": "10:30",
       "end": "10:45",
       "type": "break",
@@ -146,6 +139,13 @@
       "end": "14:25",
       "type": "break",
       "title": "Afternoon break"
+    },
+    {
+      "date": "2027-06-29",
+      "start": "09:00",
+      "end": "09:50",
+      "type": "lesson",
+      "title": "Searching Algorithms"
     },
     {
       "date": "2027-06-29",

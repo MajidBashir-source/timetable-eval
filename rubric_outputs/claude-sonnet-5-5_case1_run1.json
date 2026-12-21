@@ -1,0 +1,103 @@
+{
+  "model": "claude-sonnet-5-5",
+  "grader_model": "claude-sonnet-5-5",
+  "case": 1,
+  "run": 1,
+  "target": "F1",
+  "plan": {
+    "title": "Comparing and ordering fractions with related denominators",
+    "objective": "By the end of the lesson, pupils can compare and order fractions whose denominators are multiples of the same number (e.g. halves, quarters and eighths; thirds, sixths and twelfths; fifths, tenths and twentieths) by converting them to equivalent fractions with a common denominator, and can explain their reasoning using the symbols <, > and =.",
+    "timings": [
+      {
+        "minutes": 5,
+        "activity": "Starter: 'Which is bigger?' Show pairs of fractions with the same denominator (3/8 and 5/8) or the same numerator (1/4 and 1/8) on the board. Recap that equal parts matter: the larger the denominator, the smaller each part. Then show 1/2 and 3/4 and ask pupils how they could prove which is larger.",
+        "pupils_do": "Look at each pair and vote with thumbs up or down, or write the answer on a mini whiteboard. Talk with a partner about how they know, using the words 'numerator', 'denominator' and 'equal parts'. Suggest ways to prove 1/2 and 3/4, such as drawing a diagram or finding equivalent fractions."
+      },
+      {
+        "minutes": 10,
+        "activity": "Teacher input with a fraction wall and number line. Model comparing 3/4 and 5/8: find that 8 is a multiple of 4, so 3/4 = 6/8, then compare 6/8 and 5/8. Model it on the fraction wall and on a 0\u20131 number line, then show the written method with the multiply-top-and-bottom arrow notation. Repeat with 2/3, 5/6 and 7/12 (multiples of 3), ordering three fractions by converting them all to twelfths. State the rule: when one denominator is a multiple of the others, change every fraction to that larger denominator, then compare numerators.",
+        "pupils_do": "Watch and join in with the modelling. Use a fraction wall to check each step. Say aloud the scale factor (\u00d72, \u00d73, \u00d74) used to convert each fraction. Copy one worked example into their books and place the fractions on a number line."
+      },
+      {
+        "minutes": 10,
+        "activity": "Guided practice using mini whiteboards. Give a sequence of problems of increasing difficulty: 1/2 and 3/8; 5/6 and 2/3; 3/5 and 7/10; then order 1/4, 3/8 and 1/2. Include one misconception check: 'Sam says 5/8 is bigger than 3/4 because 5 and 8 are bigger numbers than 3 and 4. Is he right?'",
+        "pupils_do": "Solve each problem on a whiteboard, showing the conversion to a common denominator. Hold up answers. Explain to a partner the multiplication used. Decide whether Sam is right and write a sentence to explain why not (5/8 < 6/8)."
+      },
+      {
+        "minutes": 15,
+        "activity": "Independent differentiated tasks (see tasks section). The teacher works first with the support group using fraction walls and strips, then circulates to question core and extension pupils: 'Which denominator will you choose? Why?' and 'How do you know it's a multiple?'",
+        "pupils_do": "Work on the support, core or extension task. Show the conversion to a common denominator for every comparison. Use <, > and = correctly. Check answers by placing the fractions on a number line or fraction wall."
+      },
+      {
+        "minutes": 5,
+        "activity": "Plenary: 'Spot the mistake' and 'Always, sometimes, never'. Show a worked example where a pupil has converted only one fraction, or compared numerators without changing denominators. Discuss the statement: 'If the numerator is bigger, the fraction is bigger.'",
+        "pupils_do": "Find and correct the error. Decide whether the statement is always, sometimes or never true, and give a counter-example (e.g. 5/8 < 3/4, or 3/10 < 2/4). Share their reasoning with the class."
+      },
+      {
+        "minutes": 5,
+        "activity": "Exit quiz. Pupils answer the four assessment questions individually and silently on paper or a whiteboard. The teacher collects them to inform the next lesson.",
+        "pupils_do": "Answer the four questions independently, showing the conversion to a common denominator, and hand in their answers."
+      }
+    ],
+    "tasks": {
+      "support": "Uses fraction walls and strips, with denominators 2, 4 and 8 only. 1) Use the fraction wall to complete with <, > or =: 1/2 __ 3/4; 5/8 __ 1/2; 3/4 __ 5/8; 2/4 __ 4/8. 2) Colour fraction strips to show 1/4, 3/8 and 1/2, then write them in order from smallest to largest. 3) Complete the equivalent fractions to help you compare: 3/4 = __/8, so 3/4 __ 5/8. 4) Order from smallest to largest: 3/4, 1/2, 5/8 (change them all to eighths first).",
+      "core": "Uses denominators from the same family (3, 6, 12; 5, 10, 20; 2, 4, 8), with no fraction wall provided. 1) Compare using <, > or =: 2/3 __ 5/6; 3/4 __ 7/8; 7/10 __ 3/5; 5/12 __ 1/3. 2) Order from smallest to largest: 7/12, 2/3, 5/6. 3) Order from smallest to largest: 3/5, 7/10, 11/20. 4) Order from largest to smallest: 5/8, 3/4, 1/2, 7/8. 5) Reasoning: Mia says 9/10 is smaller than 17/20 because 9 is smaller than 17. Is she right? Prove it.",
+      "extension": "Uses a wider range of denominators, multi-step reasoning and mixed numbers. 1) Order from smallest to largest: 3/4, 7/12, 5/8 (hint: find a denominator that 4, 8 and 12 all go into). 2) Which is larger, 1 3/4 or 15/8? Show how you know. 3) Find a fraction with denominator 12 that lies between 1/2 and 3/4. Is there more than one? List them all. 4) Find a fraction with denominator 20 that lies between 7/10 and 4/5. How many are there? 5) Write three different fractions with denominator 16 that lie between 1/2 and 3/4, then order them. 6) Create your own ordering problem with four fractions whose denominators are multiples of the same number. Swap with a partner and solve each other's."
+    },
+    "assessment": {
+      "questions": [
+        "Which is greater, 3/4 or 5/8? Write the comparison using < or > and show your working.",
+        "Order these fractions from smallest to largest: 5/6, 7/12, 2/3.",
+        "Which is greater, 9/10 or 17/20? Explain how you know.",
+        "Tom says 5/8 is greater than 3/4 because 5 and 8 are bigger than 3 and 4. Explain why Tom is wrong."
+      ],
+      "tests_objective": "Question 1 checks that pupils can compare two fractions by converting one to a common denominator (3/4 = 6/8, so 3/4 > 5/8). Question 2 checks that pupils can order three fractions from the same denominator family by converting all of them to twelfths (7/12, 8/12, 10/12). Question 3 checks the same method with a different denominator family (tenths and twentieths): 9/10 = 18/20, so 9/10 > 17/20, and pupils must explain their reasoning. Question 4 checks that pupils understand why comparing numerators or denominators alone fails when denominators differ, which tackles the most common misconception. Together the questions show whether pupils can choose a common denominator, convert accurately, compare correctly and explain their reasoning. Pupils who get Questions 1 and 2 right but cannot explain Questions 3 and 4 need further work on reasoning. Pupils who get Question 1 wrong need more practice with fraction walls and equivalence."
+    }
+  },
+  "structure": [],
+  "grade": {
+    "curriculum": {
+      "score": "pass",
+      "covered": [
+        "F1"
+      ],
+      "missed": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "evidence": "pupils can compare and order fractions whose denominators are multiples of the same number",
+      "reason": "F1 is the whole focus of the lesson, with modelling, practice, tasks and quiz all on comparing and ordering related-denominator fractions; equivalent fractions are used only as a method, and mixed numbers appear only briefly in one extension question, so F2, F3 and F4 are not taught."
+    },
+    "tiers": {
+      "score": "pass",
+      "evidence": "Find a fraction with denominator 12 that lies between 1/2 and 3/4. Is there more than one? List them all.",
+      "reason": "Support uses fraction walls with denominators 2, 4 and 8 only and scaffolded steps, core uses the wider denominator families with no wall plus a reasoning question, and extension moves to finding fractions between others, mixed numbers and creating problems, which goes deeper rather than just adding more."
+    },
+    "assessment": {
+      "score": "pass",
+      "evidence": "Which is greater, 9/10 or 17/20? Explain how you know.",
+      "reason": "The four-question individual exit quiz directly tests comparing, ordering and explaining with related denominators, includes a misconception question, and the plan says how the answers will show who needs further work."
+    }
+  },
+  "grader_problems": [],
+  "metrics": {
+    "calls": [
+      {
+        "model": "claude-sonnet-5-5",
+        "seconds": 35.718,
+        "input_tokens": 318,
+        "output_tokens": 4917
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "seconds": 6.674,
+        "input_tokens": 3256,
+        "output_tokens": 1001
+      }
+    ],
+    "seconds": 42.392,
+    "input_tokens": 3574,
+    "output_tokens": 5918
+  }
+}

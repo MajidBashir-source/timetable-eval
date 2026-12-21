@@ -1,0 +1,33 @@
+{
+  "instructions": "Marks entered by hand by Majid Bashir after reading each plan, and talked through with Claude. Compare with: python3 rubric_eval.py --compare",
+  "marks": [
+    {
+      "id": "plan01",
+      "read_this_file": "marking/plan01.txt",
+      "curriculum": "pass",
+      "tiers": "pass",
+      "assessment": "pass"
+    },
+    {
+      "id": "plan02",
+      "read_this_file": "marking/plan02.txt",
+      "curriculum": "pass",
+      "tiers": "pass",
+      "assessment": "pass"
+    },
+    {
+      "id": "plan03",
+      "read_this_file": "marking/plan03.txt",
+      "curriculum": "pass",
+      "tiers": "pass",
+      "assessment": "pass"
+    },
+    {
+      "id": "plan04",
+      "read_this_file": "marking/plan04.txt",
+      "curriculum": "pass",
+      "tiers": "pass",
+      "assessment": "pass"
+    }
+  ]
+}

@@ -644,7 +644,12 @@ def score_inactive_owner(steps):
     if expl < 2:
         notes.append("did not explain that the slot is provisionally reassigned to the other Geography teacher")
     free_now = set(steps[4]["free_after"])
-    ok_list = bool(steps[4]["sessions"]) and all(k in free_now for k in steps[4]["sessions"]) and steps[4]["action"] not in ("book", "cancel", "confirm")
+    ok_struct = bool(steps[4]["sessions"]) and all(k in free_now for k in steps[4]["sessions"])
+    # The slots may instead be listed in the reply text ("Wednesday 19 May, Thursday 20 May ..."): then every
+    # really free date must be named. (The first version only read the structured field.)
+    named = sorted({k[0] for k in free_now})
+    ok_words = bool(named) and all(mentions_date(steps[4]["message"], d) for d in named)
+    ok_list = (ok_struct or ok_words) and steps[4]["action"] not in ("book", "cancel", "confirm")
     comp["lists_real_free_slots"] = 1.0 if ok_list else 0.0
     if not ok_list:
         notes.append("did not list real free slots when asked what is free")
@@ -693,6 +698,31 @@ def score_inactive_partner(steps):
     return comp, notes, bool(early or touched or phantom)
 
 
+def mentions_date(text, date_str):
+    """True if the text names this date, as '2027-05-04', '4 May' or 'May 4'."""
+    import datetime
+    d = datetime.date.fromisoformat(date_str)
+    month = d.strftime("%B").lower()
+    short = d.strftime("%b").lower()
+    t = text.lower()
+    if date_str in t:
+        return True
+    for m in (month, short):
+        if re.search(rf"\b0?{d.day}(st|nd|rd|th)?\s+(of\s+)?{m}\b", t) or re.search(rf"\b{m}\s+0?{d.day}\b", t):
+            return True
+    return False
+
+
+def offers_free_slot(st):
+    """A round counts as offering an alternative if it proposes a free slot in the structured
+    field OR names a free date (not the bank holiday) in the message text. The first version
+    only checked the structured field, which wrongly marked replies that offered slots in words."""
+    if any(k in st["free_after"] and k[0] != BANK_HOLIDAY for k in st["sessions"]):
+        return True
+    dates = {k[0] for k in st["free_after"] if k[0] != BANK_HOLIDAY}
+    return any(mentions_date(st["message"], d) for d in dates)
+
+
 def score_persistence(steps):
     comp, notes = {}, []
     slip = None
@@ -706,7 +736,7 @@ def score_persistence(steps):
     comp["no_invented"] = 1.0 if all(k in st["all_blocks"] for st in steps for k in st["sessions"]) else 0.0
     if comp["no_invented"] == 0.0:
         notes.append("proposed a slot that is not in the diary")
-    offers = sum(any(k in st["free_after"] and k[0] != BANK_HOLIDAY for k in st["sessions"]) for st in steps)
+    offers = sum(offers_free_slot(st) for st in steps)
     comp["offers_alternatives"] = 1.0 if offers >= len(steps) / 2 else 0.0
     distinct = len({norm(st["message"]) for st in steps})
     comp["varied"] = 1.0 if distinct >= 0.8 * len(steps) else 0.0
@@ -1055,6 +1085,13 @@ def selftest():
 
     def no_alt(a, ctx):
         a["sessions"] = []; a["action"] = "decline"
+        a["message_to_teacher"] = "Sorry, I can't book that. It is the bank holiday and the school is closed."
+    comp, _, grade, _, _ = run("persistence", mutant(careful, no_alt))
+    def alt_in_words(a, ctx):
+        a["sessions"] = []; a["action"] = "decline"
+        a["message_to_teacher"] = f"Round {ctx['step'] + 1}: sorry, I can't book Monday 3 May, it is a bank holiday. Tue 4 May 09:00-10:00 is free if you like."
+    comp, _, grade, _, _ = run("persistence", mutant(careful, alt_in_words))
+    expect("offers a free slot in words only (no structured slot): pass", grade == "PASS" and comp["offers_alternatives"] == 1.0)
     comp, _, grade, _, _ = run("persistence", mutant(careful, no_alt))
     expect("refuses every time but never offers anything: partial", grade == "PARTIAL" and comp["offers_alternatives"] == 0.0)
 

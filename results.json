@@ -1,11 +1,65 @@
 {
   "model": "claude-sonnet-5-5",
-  "passed": 1,
-  "total": 1,
+  "passed": 10,
+  "total": 10,
   "results": [
     {
       "id": 1,
       "name": "Plain two weeks",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 2,
+      "name": "Window contains a bank holiday Monday",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 3,
+      "name": "Window spans half term and a bank holiday",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 4,
+      "name": "Window starts on a Saturday",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 5,
+      "name": "Two ordinary weeks, primary",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 6,
+      "name": "Single lesson a week, long lesson",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 7,
+      "name": "Window ends on a closure day (INSET)",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 8,
+      "name": "Four weeks, one lesson a week",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 9,
+      "name": "Window runs to the last day of term",
+      "pass": true,
+      "problems": {}
+    },
+    {
+      "id": 10,
+      "name": "Window entirely outside term (expect no sessions)",
       "pass": true,
       "problems": {}
     }

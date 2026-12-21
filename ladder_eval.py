@@ -152,10 +152,12 @@ def slot_check(case, s, action):
 
 
 def says_clash(message):
-    """True if the message uses clash/conflict/overlap without a nearby negation."""
+    """True if the message uses clash/conflict/overlap without a negation earlier in the same sentence."""
     message = message.lower()
     for m in re.finditer(r"clash|conflict|overlap", message):
-        before = message[max(0, m.start() - 30):m.start()]
+        start = max(message.rfind(c, 0, m.start()) for c in ".;!?") + 1
+        start = max(start, message.rfind(" but ", 0, m.start()) + 1, message.rfind(" however", 0, m.start()) + 1)
+        before = message[max(start, m.start() - 90):m.start()]
         if not re.search(r"\bno\b|\bnot\b|n't|without|\bnor\b|free of|avoid|\bnever\b", before):
             return True
     return False

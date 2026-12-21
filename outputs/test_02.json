@@ -26,7 +26,7 @@
       "start": "09:00",
       "end": "10:00",
       "type": "lesson",
-      "title": "Electric Circuits and Symbols"
+      "title": "Static electricity and charge"
     },
     {
       "date": "2027-04-27",
@@ -75,7 +75,7 @@
       "start": "09:00",
       "end": "10:00",
       "type": "lesson",
-      "title": "Measuring Current with Ammeters"
+      "title": "Circuits and current"
     },
     {
       "date": "2027-04-29",
@@ -124,7 +124,7 @@
       "start": "09:00",
       "end": "10:00",
       "type": "lesson",
-      "title": "Voltage and Potential Difference"
+      "title": "Voltage and resistance"
     },
     {
       "date": "2027-05-04",
@@ -173,7 +173,7 @@
       "start": "09:00",
       "end": "10:00",
       "type": "lesson",
-      "title": "Resistance and Ohm's Law"
+      "title": "Series and parallel circuits"
     },
     {
       "date": "2027-05-06",

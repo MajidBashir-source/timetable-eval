@@ -1,0 +1,99 @@
+{
+  "model": "claude-opus-5-5",
+  "grader_model": "claude-opus-5-5",
+  "case": 3,
+  "run": 1,
+  "target": "F3",
+  "plan": {
+    "title": "Wholes and Parts: Converting Between Mixed Numbers and Improper Fractions",
+    "objective": "By the end of the lesson, pupils will be able to identify mixed numbers and improper fractions, explain that they can show the same amount, and convert accurately in both directions (e.g. 2 3/4 = 11/4 and 17/5 = 3 2/5), using diagrams first and then a written method.",
+    "timings": [
+      {
+        "minutes": 5,
+        "activity": "Starter: fluency warm-up on multiplication and division facts with remainders (e.g. 4 x 3 + 2, 17 \u00f7 5), followed by the question 'How many quarters make one whole?'",
+        "pupils_do": "Pupils answer quick-fire questions on mini whiteboards and show them on the teacher's signal. They recall that 4/4, 3/3 and 5/5 each equal one whole."
+      },
+      {
+        "minutes": 12,
+        "activity": "Teacher input: introduce the vocabulary 'proper fraction', 'improper fraction' and 'mixed number'. Use fraction circles and a number line to show 7/4 as one whole and three quarters, which is 1 3/4. Model both methods. Improper to mixed: divide the numerator by the denominator, so 11 \u00f7 4 = 2 r 3, giving 2 3/4. Mixed to improper: multiply the whole number by the denominator and add the numerator, so 2 x 4 + 3 = 11, giving 11/4. Address the misconception that the denominator changes.",
+        "pupils_do": "Pupils sort cards showing 3/5, 9/4, 1 1/2, 6/6 and 2 2/3 into three groups (proper, improper and mixed) with a talk partner. They count quarters aloud along the number line and explain to a partner why 7/4 and 1 3/4 are equal."
+      },
+      {
+        "minutes": 8,
+        "activity": "Guided practice: 'I do, we do, you do' using bar models and number lines. Examples include 5/3, 2 1/5, 13/6 and 3 2/3.",
+        "pupils_do": "Pupils draw quick bar models and convert each example on whiteboards, showing their working. They hold up answers so the teacher can check, then correct any errors with a partner."
+      },
+      {
+        "minutes": 18,
+        "activity": "Differentiated independent tasks (support, core and extension), with the teacher running a focus group for the support pupils.",
+        "pupils_do": "Pupils complete their differentiated task in their books, showing diagrams or written working. Early finishers on each task move on to a challenge card."
+      },
+      {
+        "minutes": 7,
+        "activity": "Plenary and exit quiz: a 5-question quiz done independently, followed by a quick self-mark and a 'thumbs' confidence check.",
+        "pupils_do": "Pupils answer the exit questions on a slip, then mark them in a different colour pen as the teacher reveals the answers. They hand in the slips so the teacher can group pupils for the next lesson."
+      }
+    ],
+    "tasks": {
+      "support": "With concrete and pictorial support (fraction circles, pre-drawn bar models and number lines), pupils convert improper fractions with small numerators into mixed numbers using halves, thirds and quarters only (e.g. 3/2, 5/4, 7/3, 9/4). They then convert simple mixed numbers back (e.g. 1 1/2, 2 1/4) by counting the parts shaded on the diagrams. A sentence stem is provided: '___ wholes and ___ parts left over make ___'.",
+      "core": "Pupils convert in both directions using the written method, with diagrams only as a check. The set covers denominators from 2 to 10 and numerators up to 50 (e.g. 23/5, 31/8, 4 2/7, 6 3/10). They then complete a 'Spot the mistake' section (e.g. 'Sam says 3 2/5 = 17/15'), explaining each error in a sentence. They finish by placing 9/4, 2 1/2 and 11/5 on a 0 to 3 number line.",
+      "extension": "Pupils work with larger numbers and reasoning problems. First they convert and then order a mixed set: 29/6, 4 5/6, 4 2/3 and 37/8. Next they solve 'Missing numbers' problems (e.g. ?/7 = 5 3/7; 4 ?/9 = 40/9). Then they solve a word problem: 'A recipe needs 3/4 of a cup of flour per batch. Mia uses 15/4 cups. How many full batches can she make, and what fraction of a batch is left over?' Finally, they investigate 'How many different improper fractions with a denominator less than 10 equal a number between 2 and 3?' and explain the pattern they find."
+    },
+    "assessment": {
+      "questions": [
+        "1. Circle the improper fraction: 3/8, 8/3, 1 3/8 (Answer: 8/3)",
+        "2. Convert 13/4 into a mixed number. (Answer: 3 1/4)",
+        "3. Convert 2 5/6 into an improper fraction. (Answer: 17/6)",
+        "4. Fill in the missing number: 4 ?/5 = 22/5 (Answer: 2)",
+        "5. Jack says 1 2/3 = 5/9. Is he correct? Explain your answer. (Answer: No. 1 whole is 3/3, so 3/3 + 2/3 = 5/3. The denominator stays as thirds.)"
+      ],
+      "tests_objective": "Question 1 checks that pupils can recognise an improper fraction compared with a proper fraction and a mixed number. Questions 2 and 3 check conversion in each direction (improper to mixed, then mixed to improper). Question 4 checks deeper understanding by asking pupils to reason backwards rather than follow a procedure. Question 5 targets the common misconception of changing the denominator and requires an explanation, which shows whether pupils understand why the methods work rather than just applying a rule. Together, the questions cover both parts of the curriculum statement: recognising the forms and converting between them."
+    }
+  },
+  "structure": [],
+  "grade": {
+    "curriculum": {
+      "score": "pass",
+      "covered": [
+        "F3"
+      ],
+      "missed": [
+        "F1",
+        "F2",
+        "F4"
+      ],
+      "evidence": "Improper to mixed: divide the numerator by the denominator, so 11 \u00f7 4 = 2 r 3, giving 2 3/4. Mixed to improper: multiply the whole number by the denominator and add the numerator, so 2 x 4 + 3 = 11, giving 11/4.",
+      "reason": "The whole lesson teaches pupils to recognise mixed numbers and improper fractions and convert both ways; the extension's ordering task uses unrelated denominators (6, 3, 8), so it does not properly cover F1, and F2 and F4 are not taught."
+    },
+    "tiers": {
+      "score": "pass",
+      "evidence": "Pupils work with larger numbers and reasoning problems. First they convert and then order a mixed set: 29/6, 4 5/6, 4 2/3 and 37/8. Next they solve 'Missing numbers' problems (e.g. ?/7 = 5 3/7; 4 ?/9 = 40/9).",
+      "reason": "The tiers clearly rise in difficulty: support uses concrete aids and only halves, thirds and quarters; core uses the written method with numerators up to 50 plus error-spotting; extension adds ordering, working backwards, a word problem and an open investigation that needs an explanation."
+    },
+    "assessment": {
+      "score": "pass",
+      "evidence": "5. Jack says 1 2/3 = 5/9. Is he correct? Explain your answer. (Answer: No. 1 whole is 3/3, so 3/3 + 2/3 = 5/3. The denominator stays as thirds.)",
+      "reason": "The independent 5-question exit quiz tests recognition, conversion in both directions, working backwards and the denominator misconception, and the slips are handed in so the teacher can see who has met the objective."
+    }
+  },
+  "grader_problems": [],
+  "metrics": {
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "seconds": 21.608,
+        "input_tokens": 321,
+        "output_tokens": 2204
+      },
+      {
+        "model": "claude-opus-5-5",
+        "seconds": 9.953,
+        "input_tokens": 2616,
+        "output_tokens": 1212
+      }
+    ],
+    "seconds": 31.561,
+    "input_tokens": 2937,
+    "output_tokens": 3416
+  }
+}

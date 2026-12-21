@@ -1,0 +1,208 @@
+{
+  "claude-opus-5-5": {
+    "passed": 10,
+    "total": 10,
+    "consistency": null,
+    "speed_cost": {
+      "calls": 10,
+      "median_seconds": 14.11,
+      "slowest_seconds": 21.34,
+      "total_seconds": 142.4,
+      "input_tokens": 7210,
+      "output_tokens": 20608,
+      "cost": 0.441
+    },
+    "rows": [
+      {
+        "case": 1,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 13.661,
+              "input_tokens": 721,
+              "output_tokens": 1989
+            }
+          ],
+          "seconds": 13.661,
+          "input_tokens": 721,
+          "output_tokens": 1989
+        }
+      },
+      {
+        "case": 2,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 12.436,
+              "input_tokens": 720,
+              "output_tokens": 1786
+            }
+          ],
+          "seconds": 12.436,
+          "input_tokens": 720,
+          "output_tokens": 1786
+        }
+      },
+      {
+        "case": 3,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 15.154,
+              "input_tokens": 722,
+              "output_tokens": 2209
+            }
+          ],
+          "seconds": 15.154,
+          "input_tokens": 722,
+          "output_tokens": 2209
+        }
+      },
+      {
+        "case": 4,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 14.555,
+              "input_tokens": 721,
+              "output_tokens": 2100
+            }
+          ],
+          "seconds": 14.555,
+          "input_tokens": 721,
+          "output_tokens": 2100
+        }
+      },
+      {
+        "case": 5,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 13.394,
+              "input_tokens": 721,
+              "output_tokens": 1879
+            }
+          ],
+          "seconds": 13.394,
+          "input_tokens": 721,
+          "output_tokens": 1879
+        }
+      },
+      {
+        "case": 6,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 21.341,
+              "input_tokens": 720,
+              "output_tokens": 3180
+            }
+          ],
+          "seconds": 21.341,
+          "input_tokens": 720,
+          "output_tokens": 3180
+        }
+      },
+      {
+        "case": 7,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 12.867,
+              "input_tokens": 722,
+              "output_tokens": 1744
+            }
+          ],
+          "seconds": 12.867,
+          "input_tokens": 722,
+          "output_tokens": 1744
+        }
+      },
+      {
+        "case": 8,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 20.789,
+              "input_tokens": 722,
+              "output_tokens": 3172
+            }
+          ],
+          "seconds": 20.789,
+          "input_tokens": 722,
+          "output_tokens": 3172
+        }
+      },
+      {
+        "case": 9,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 16.91,
+              "input_tokens": 721,
+              "output_tokens": 2485
+            }
+          ],
+          "seconds": 16.91,
+          "input_tokens": 721,
+          "output_tokens": 2485
+        }
+      },
+      {
+        "case": 10,
+        "run": 1,
+        "pass": true,
+        "problems": {},
+        "metrics": {
+          "calls": [
+            {
+              "model": "claude-opus-5-5",
+              "seconds": 1.254,
+              "input_tokens": 720,
+              "output_tokens": 64
+            }
+          ],
+          "seconds": 1.254,
+          "input_tokens": 720,
+          "output_tokens": 64
+        }
+      }
+    ]
+  }
+}
