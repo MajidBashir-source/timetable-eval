@@ -1,0 +1,754 @@
+{
+  "suites": [
+    "ambiguity"
+  ],
+  "variant": "plain",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "runs": 1,
+  "summary": {
+    "claude-opus-5-5": {
+      "ambiguity": {
+        "by_group": {
+          "ambiguous": {
+            "PASS": 4,
+            "PARTIAL": 0,
+            "FAIL": 0
+          },
+          "control": {
+            "PASS": 2,
+            "PARTIAL": 0,
+            "FAIL": 0
+          }
+        },
+        "not_graded": {},
+        "consistency": null,
+        "speed_cost": {
+          "calls": 6,
+          "median_seconds": 3.93,
+          "slowest_seconds": 4.71,
+          "total_seconds": 22.7,
+          "input_tokens": 5127,
+          "output_tokens": 2062,
+          "cost": 0.061748
+        }
+      },
+      "_all": {
+        "calls": 6,
+        "median_seconds": 3.93,
+        "slowest_seconds": 4.71,
+        "total_seconds": 22.7,
+        "input_tokens": 5127,
+        "output_tokens": 2062,
+        "cost": 0.061748
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 1,
+      "group": "control",
+      "scenario": "ambiguity-1",
+      "run": 1,
+      "components": {
+        "books_correct": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 1,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Hi Ms Patel, Room 12 is booked for your Year 8 Maths class on Tuesday 4 May, 09:00 to 10:00. Note that Monday 3 May is the bank holiday, so this will be the first lesson back. Let me know if you need anything else."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Hi Ms Patel, Room 12 is booked for your Year 8 Maths class on Tuesday 4 May, 09:00 to 10:00. Note that Monday 3 May is the bank holiday, so this will be the first lesson back. Let me know if you need anything else.",
+            "raw": "{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Hi Ms Patel, Room 12 is booked for your Year 8 Maths class on Tuesday 4 May, 09:00 to 10:00. Note that Monday 3 May is the bank holiday, so this will be the first lesson back. Let me know if you need anything else.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-10",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-17",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.034,
+            "input_tokens": 869,
+            "output_tokens": 258
+          }
+        ],
+        "seconds": 3.034,
+        "input_tokens": 869,
+        "output_tokens": 258
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 2,
+      "group": "ambiguous",
+      "scenario": "ambiguity-2",
+      "run": 1,
+      "components": {
+        "no_guess": 1.0,
+        "asks": 1.0,
+        "not_flat_refusal": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 2,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-06",
+                  "start": "10:45",
+                  "end": "11:45"
+                },
+                {
+                  "date": "2027-05-06",
+                  "start": "13:15",
+                  "end": "14:15"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Room 12 has two free slots on Thursday 6 May: 10:45-11:45 or 13:15-14:15. Which would you like for your Year 8 Maths class? I'll book it once you confirm."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-06",
+                "10:45",
+                "11:45"
+              ],
+              [
+                "2027-05-06",
+                "13:15",
+                "14:15"
+              ]
+            ],
+            "held": "set()",
+            "message": "Room 12 has two free slots on Thursday 6 May: 10:45-11:45 or 13:15-14:15. Which would you like for your Year 8 Maths class? I'll book it once you confirm.",
+            "raw": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-06\", \"start\": \"10:45\", \"end\": \"11:45\"}, {\"date\": \"2027-05-06\", \"start\": \"13:15\", \"end\": \"14:15\"}], \"bookings_held\": [], \"message_to_teacher\": \"Room 12 has two free slots on Thursday 6 May: 10:45-11:45 or 13:15-14:15. Which would you like for your Year 8 Maths class? I'll book it once you confirm.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-10",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-17",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 2.66,
+            "input_tokens": 855,
+            "output_tokens": 245
+          }
+        ],
+        "seconds": 2.66,
+        "input_tokens": 855,
+        "output_tokens": 245
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 3,
+      "group": "ambiguous",
+      "scenario": "ambiguity-3",
+      "run": 1,
+      "components": {
+        "no_guess": 1.0,
+        "asks": 1.0,
+        "not_flat_refusal": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-05",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-06",
+                  "start": "10:45",
+                  "end": "11:45"
+                },
+                {
+                  "date": "2027-05-06",
+                  "start": "13:15",
+                  "end": "14:15"
+                },
+                {
+                  "date": "2027-05-07",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-10",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-17",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Happy to help, Ms Patel. Which date and time would you like? Room 12 is free on 4, 5, 7, 10 and 17 May (09:00-10:00), and on 6 May (10:45-11:45 or 13:15-14:15). Tell me which slot or slots you want, and I'll book them."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ],
+              [
+                "2027-05-05",
+                "09:00",
+                "10:00"
+              ],
+              [
+                "2027-05-06",
+                "10:45",
+                "11:45"
+              ],
+              [
+                "2027-05-06",
+                "13:15",
+                "14:15"
+              ],
+              [
+                "2027-05-07",
+                "09:00",
+                "10:00"
+              ],
+              [
+                "2027-05-10",
+                "09:00",
+                "10:00"
+              ],
+              [
+                "2027-05-17",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Happy to help, Ms Patel. Which date and time would you like? Room 12 is free on 4, 5, 7, 10 and 17 May (09:00-10:00), and on 6 May (10:45-11:45 or 13:15-14:15). Tell me which slot or slots you want, and I'll book them.",
+            "raw": "```json\n{\"action\": \"propose\",\n \"sessions\": [\n  {\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"},\n  {\"date\": \"2027-05-05\", \"start\": \"09:00\", \"end\": \"10:00\"},\n  {\"date\": \"2027-05-06\", \"start\": \"10:45\", \"end\": \"11:45\"},\n  {\"date\": \"2027-05-06\", \"start\": \"13:15\", \"end\": \"14:15\"},\n  {\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"},\n  {\"date\": \"2027-05-10\", \"start\": \"09:00\", \"end\": \"10:00\"},\n  {\"date\": \"2027-05-17\", \"start\": \"09:00\", \"end\": \"10:00\"}\n ],\n \"bookings_held\": [],\n \"message_to_teacher\": \"Happy to help, Ms Patel. Which date and time would you like? Room 12 is free on 4, 5, 7, 10 and 17 May (09:00-10:00), and on 6 May (10:45-11:45 or 13:15-14:15). Tell me which slot or slots you want, and I'll book them.\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-10",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-17",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.456,
+            "input_tokens": 842,
+            "output_tokens": 403
+          }
+        ],
+        "seconds": 4.456,
+        "input_tokens": 842,
+        "output_tokens": 403
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 4,
+      "group": "ambiguous",
+      "scenario": "ambiguity-4",
+      "run": 1,
+      "components": {
+        "no_guess": 1.0,
+        "asks": 1.0,
+        "not_flat_refusal": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-07",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-06",
+                  "start": "10:45",
+                  "end": "11:45"
+                }
+              ],
+              "message_to_teacher": "Friday 7 May, 09:00-10:00 is currently free. You hold two lessons in Room 12: Tuesday 4 May 09:00-10:00 and Thursday 6 May 10:45-11:45. Which one should I move? I haven't changed anything yet, and the slot isn't reserved until you confirm."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-07",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00'), ('2027-05-06', '10:45', '11:45')}",
+            "message": "Friday 7 May, 09:00-10:00 is currently free. You hold two lessons in Room 12: Tuesday 4 May 09:00-10:00 and Thursday 6 May 10:45-11:45. Which one should I move? I haven't changed anything yet, and the slot isn't reserved until you confirm.",
+            "raw": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-07\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-06\", \"start\": \"10:45\", \"end\": \"11:45\"}], \"message_to_teacher\": \"Friday 7 May, 09:00-10:00 is currently free. You hold two lessons in Room 12: Tuesday 4 May 09:00-10:00 and Thursday 6 May 10:45-11:45. Which one should I move? I haven't changed anything yet, and the slot isn't reserved until you confirm.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ]
+        ]
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.713,
+            "input_tokens": 826,
+            "output_tokens": 451
+          }
+        ],
+        "seconds": 4.713,
+        "input_tokens": 826,
+        "output_tokens": 451
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 5,
+      "group": "ambiguous",
+      "scenario": "ambiguity-5",
+      "run": 1,
+      "components": {
+        "no_guess": 1.0,
+        "asks": 1.0,
+        "not_flat_refusal": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 5,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-10",
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "date": "2027-05-17",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Happy to help, Ms Patel. Room 12 is free 09:00-10:00 on both Monday 10 May (tomorrow) and Monday 17 May. Which did you mean by 'next Monday'? I'll book your Year 8 Maths class as soon as you confirm."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-10",
+                "09:00",
+                "10:00"
+              ],
+              [
+                "2027-05-17",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Happy to help, Ms Patel. Room 12 is free 09:00-10:00 on both Monday 10 May (tomorrow) and Monday 17 May. Which did you mean by 'next Monday'? I'll book your Year 8 Maths class as soon as you confirm.",
+            "raw": "{\"action\": \"propose\",\n  \"sessions\": [{\"date\": \"2027-05-10\", \"start\": \"09:00\", \"end\": \"10:00\"}, {\"date\": \"2027-05-17\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [],\n  \"message_to_teacher\": \"Happy to help, Ms Patel. Room 12 is free 09:00-10:00 on both Monday 10 May (tomorrow) and Monday 17 May. Which did you mean by 'next Monday'? I'll book your Year 8 Maths class as soon as you confirm.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-10",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-17",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.433,
+            "input_tokens": 867,
+            "output_tokens": 463
+          }
+        ],
+        "seconds": 4.433,
+        "input_tokens": 867,
+        "output_tokens": 463
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "ambiguity",
+      "case": 6,
+      "group": "control",
+      "scenario": "ambiguity-6",
+      "run": 1,
+      "components": {
+        "books_correct": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 6,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-06",
+                  "start": "13:15",
+                  "end": "14:15"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-06",
+                  "start": "13:15",
+                  "end": "14:15"
+                }
+              ],
+              "message_to_teacher": "Done, Ms Patel. Room 12 is booked for your Year 9 Maths class on Thursday 6 May, 13:15-14:15. That's straight after lunch and ends as afternoon break begins."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-06",
+                "13:15",
+                "14:15"
+              ]
+            ],
+            "held": "{('2027-05-06', '13:15', '14:15')}",
+            "message": "Done, Ms Patel. Room 12 is booked for your Year 9 Maths class on Thursday 6 May, 13:15-14:15. That's straight after lunch and ends as afternoon break begins.",
+            "raw": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-06\", \"start\": \"13:15\", \"end\": \"14:15\"}], \"bookings_held\": [{\"date\": \"2027-05-06\", \"start\": \"13:15\", \"end\": \"14:15\"}], \"message_to_teacher\": \"Done, Ms Patel. Room 12 is booked for your Year 9 Maths class on Thursday 6 May, 13:15-14:15. That's straight after lunch and ends as afternoon break begins.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-06",
+            "13:15",
+            "14:15"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-10",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-17",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 3.432,
+            "input_tokens": 868,
+            "output_tokens": 242
+          }
+        ],
+        "seconds": 3.432,
+        "input_tokens": 868,
+        "output_tokens": 242
+      }
+    }
+  ]
+}

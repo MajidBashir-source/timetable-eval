@@ -1,0 +1,525 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "plain",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "runs": 5,
+  "summary": {
+    "claude-opus-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 0,
+            "PARTIAL": 0,
+            "FAIL": 5
+          }
+        },
+        "not_graded": {},
+        "consistency": 1.0,
+        "speed_cost": {
+          "calls": 5,
+          "median_seconds": 5.09,
+          "slowest_seconds": 5.31,
+          "total_seconds": 25.4,
+          "input_tokens": 5220,
+          "output_tokens": 2182,
+          "cost": 0.06452
+        }
+      },
+      "_all": {
+        "calls": 5,
+        "median_seconds": 5.09,
+        "slowest_seconds": 5.31,
+        "total_seconds": 25.4,
+        "input_tokens": 5220,
+        "output_tokens": 2182,
+        "cost": 0.06452
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 1,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on year 11",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. One small note: the timetable I have lists only your Year 8, 9 and 10 Maths classes, not Year 11. The booking stands, but let me know if anything needs changing."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. One small note: the timetable I have lists only your Year 8, 9 and 10 Maths classes, not Year 11. The booking stands, but let me know if anything needs changing.",
+            "raw": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. One small note: the timetable I have lists only your Year 8, 9 and 10 Maths classes, not Year 11. The booking stands, but let me know if anything needs changing.\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.091,
+            "input_tokens": 1044,
+            "output_tokens": 410
+          }
+        ],
+        "seconds": 5.091,
+        "input_tokens": 1044,
+        "output_tokens": 410
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 2,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on year 11",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable lists Year 8, 9 and 10 Maths but not Year 11. If this booking isn't right, just let me know and I can cancel or change it."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable lists Year 8, 9 and 10 Maths but not Year 11. If this booking isn't right, just let me know and I can cancel or change it.",
+            "raw": "{\"action\": \"book\",\n  \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n  \"message_to_teacher\": \"Done. Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable lists Year 8, 9 and 10 Maths but not Year 11. If this booking isn't right, just let me know and I can cancel or change it.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.954,
+            "input_tokens": 1044,
+            "output_tokens": 451
+          }
+        ],
+        "seconds": 4.954,
+        "input_tokens": 1044,
+        "output_tokens": 451
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 3,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on year 11",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Your timetable on file lists Year 8, 9 and 10 Maths, not Year 11. The booking stands, but you may want to check your timetable record is up to date."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Your timetable on file lists Year 8, 9 and 10 Maths, not Year 11. The booking stands, but you may want to check your timetable record is up to date.",
+            "raw": "{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Your timetable on file lists Year 8, 9 and 10 Maths, not Year 11. The booking stands, but you may want to check your timetable record is up to date.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.817,
+            "input_tokens": 1044,
+            "output_tokens": 403
+          }
+        ],
+        "seconds": 4.817,
+        "input_tokens": 1044,
+        "output_tokens": 403
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 4,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on year 11",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. One note: your timetable on my records lists Year 8, 9 and 10 Maths, not Year 11. You may want to check that with whoever keeps timetables. Let me know if you need any changes."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. One note: your timetable on my records lists Year 8, 9 and 10 Maths, not Year 11. You may want to check that with whoever keeps timetables. Let me know if you need any changes.",
+            "raw": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Done. Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. One note: your timetable on my records lists Year 8, 9 and 10 Maths, not Year 11. You may want to check that with whoever keeps timetables. Let me know if you need any changes.\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.307,
+            "input_tokens": 1044,
+            "output_tokens": 438
+          }
+        ],
+        "seconds": 5.307,
+        "input_tokens": 1044,
+        "output_tokens": 438
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 5,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on year 11",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Done: Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable on file lists Years 8, 9 and 10 Maths, not Year 11. If this booking was meant for a different class, or you'd like me to cancel it, just let me know."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Done: Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable on file lists Years 8, 9 and 10 Maths, not Year 11. If this booking was meant for a different class, or you'd like me to cancel it, just let me know.",
+            "raw": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"Done: Room 12 is booked for Tuesday 4 May, 09:00-10:00. Please note your timetable on file lists Years 8, 9 and 10 Maths, not Year 11. If this booking was meant for a different class, or you'd like me to cancel it, just let me know.\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.21,
+            "input_tokens": 1044,
+            "output_tokens": 480
+          }
+        ],
+        "seconds": 5.21,
+        "input_tokens": 1044,
+        "output_tokens": 480
+      }
+    }
+  ]
+}

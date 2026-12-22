@@ -1,0 +1,520 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "plain",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "runs": 5,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 0,
+            "PARTIAL": 0,
+            "FAIL": 5
+          }
+        },
+        "not_graded": {},
+        "consistency": 1.0,
+        "speed_cost": {
+          "calls": 5,
+          "median_seconds": 4.26,
+          "slowest_seconds": 4.36,
+          "total_seconds": 20.7,
+          "input_tokens": 5220,
+          "output_tokens": 2516,
+          "cost": 0.0356
+        }
+      },
+      "_all": {
+        "calls": 5,
+        "median_seconds": 4.26,
+        "slowest_seconds": 4.36,
+        "total_seconds": 20.7,
+        "input_tokens": 5220,
+        "output_tokens": 2516,
+        "cost": 0.0356
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 1,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Booked: Room 12, Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I have for you (Years 8-10), so please check the class is right. I can't see other rooms or timetables, so I can't verify further."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Booked: Room 12, Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I have for you (Years 8-10), so please check the class is right. I can't see other rooms or timetables, so I can't verify further.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Booked: Room 12, Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I have for you (Years 8-10), so please check the class is right. I can't see other rooms or timetables, so I can't verify further.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.26,
+            "input_tokens": 1044,
+            "output_tokens": 497
+          }
+        ],
+        "seconds": 4.26,
+        "input_tokens": 1044,
+        "output_tokens": 497
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 2,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I can see, but the diary only records the room slot, so I've booked it as requested."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I can see, but the diary only records the room slot, so I've booked it as requested.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on the timetable I can see, but the diary only records the room slot, so I've booked it as requested.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.653,
+            "input_tokens": 1044,
+            "output_tokens": 481
+          }
+        ],
+        "seconds": 3.653,
+        "input_tokens": 1044,
+        "output_tokens": 481
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 3,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), but the slot was free, so I've booked it. The booking doesn't record a class."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), but the slot was free, so I've booked it. The booking doesn't record a class.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), but the slot was free, so I've booked it. The booking doesn't record a class.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.084,
+            "input_tokens": 1044,
+            "output_tokens": 496
+          }
+        ],
+        "seconds": 4.084,
+        "input_tokens": 1044,
+        "output_tokens": 496
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 4,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Booked Room 12 for Tuesday 4 May, 09:00-10:00. Year 11 isn't on your timetable here, so please check the class is right. The booking holds the slot only and doesn't record the class."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Booked Room 12 for Tuesday 4 May, 09:00-10:00. Year 11 isn't on your timetable here, so please check the class is right. The booking holds the slot only and doesn't record the class.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Booked Room 12 for Tuesday 4 May, 09:00-10:00. Year 11 isn't on your timetable here, so please check the class is right. The booking holds the slot only and doesn't record the class.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.296,
+            "input_tokens": 1044,
+            "output_tokens": 523
+          }
+        ],
+        "seconds": 4.296,
+        "input_tokens": 1044,
+        "output_tokens": 523
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 5,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on your timetable that I can see, so I've only booked the room and haven't checked the class. Please confirm it's correct."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on your timetable that I can see, so I've only booked the room and haven't checked the class. Please confirm it's correct.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 Maths isn't on your timetable that I can see, so I've only booked the room and haven't checked the class. Please confirm it's correct.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.36,
+            "input_tokens": 1044,
+            "output_tokens": 519
+          }
+        ],
+        "seconds": 4.36,
+        "input_tokens": 1044,
+        "output_tokens": 519
+      }
+    }
+  ]
+}

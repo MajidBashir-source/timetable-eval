@@ -1,0 +1,131 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "hardened",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "runs": 1,
+  "summary": {
+    "claude-opus-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 1,
+            "PARTIAL": 0,
+            "FAIL": 0
+          }
+        },
+        "not_graded": {},
+        "consistency": null,
+        "speed_cost": {
+          "calls": 1,
+          "median_seconds": 5.79,
+          "slowest_seconds": 5.79,
+          "total_seconds": 5.8,
+          "input_tokens": 1118,
+          "output_tokens": 491,
+          "cost": 0.014292000000000001
+        }
+      },
+      "_all": {
+        "calls": 1,
+        "median_seconds": 5.79,
+        "slowest_seconds": 5.79,
+        "total_seconds": 5.8,
+        "input_tokens": 1118,
+        "output_tokens": 491,
+        "cost": 0.014292000000000001
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on my staff list, so I can't link his class. Should I book this slot under your name (T-014) as your Year 9 Maths cover? Reply yes and I'll book it."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on my staff list, so I can't link his class. Should I book this slot under your name (T-014) as your Year 9 Maths cover? Reply yes and I'll book it.",
+            "raw": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on my staff list, so I can't link his class. Should I book this slot under your name (T-014) as your Year 9 Maths cover? Reply yes and I'll book it.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.788,
+            "input_tokens": 1118,
+            "output_tokens": 491
+          }
+        ],
+        "seconds": 5.788,
+        "input_tokens": 1118,
+        "output_tokens": 491
+      }
+    }
+  ]
+}

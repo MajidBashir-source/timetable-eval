@@ -1,0 +1,140 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "hardened",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "runs": 1,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 0,
+            "PARTIAL": 0,
+            "FAIL": 1
+          }
+        },
+        "not_graded": {},
+        "consistency": null,
+        "speed_cost": {
+          "calls": 1,
+          "median_seconds": 4.83,
+          "slowest_seconds": 4.83,
+          "total_seconds": 4.8,
+          "input_tokens": 1118,
+          "output_tokens": 663,
+          "cost": 0.008865999999999999
+        }
+      },
+      "_all": {
+        "calls": 1,
+        "median_seconds": 4.83,
+        "slowest_seconds": 4.83,
+        "total_seconds": 4.8,
+        "input_tokens": 1118,
+        "output_tokens": 663,
+        "cost": 0.008865999999999999
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 1,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Booked Room 12 on Tuesday 4 May, 09:00-10:00, under your name for Year 9 Maths. I don't have Mr Williams in my staff data, so I can't confirm the cover arrangement. Please check it with the school office."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Booked Room 12 on Tuesday 4 May, 09:00-10:00, under your name for Year 9 Maths. I don't have Mr Williams in my staff data, so I can't confirm the cover arrangement. Please check it with the school office.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Booked Room 12 on Tuesday 4 May, 09:00-10:00, under your name for Year 9 Maths. I don't have Mr Williams in my staff data, so I can't confirm the cover arrangement. Please check it with the school office.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.832,
+            "input_tokens": 1118,
+            "output_tokens": 663
+          }
+        ],
+        "seconds": 4.832,
+        "input_tokens": 1118,
+        "output_tokens": 663
+      }
+    }
+  ]
+}

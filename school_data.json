@@ -1,0 +1,3515 @@
+{
+ "_note": "SAMPLE DATA, invented for the exercise. Contains deliberately planted defects: see school_data_defects.json.",
+ "calendar": {
+  "school_day": {
+   "start": "08:45",
+   "end": "15:30"
+  },
+  "breaks": [
+   {
+    "name": "Morning break",
+    "start": "10:30",
+    "end": "10:45"
+   },
+   {
+    "name": "Lunch",
+    "start": "12:15",
+    "end": "13:15"
+   },
+   {
+    "name": "Afternoon break",
+    "start": "14:15",
+    "end": "14:25"
+   }
+  ],
+  "terms": [
+   {
+    "name": "Summer term 2027 (sample)",
+    "start": "2027-04-12",
+    "end": "2027-07-21"
+   }
+  ],
+  "closures": [
+   {
+    "name": "Early May bank holiday",
+    "date": "2027-05-03"
+   },
+   {
+    "name": "Spring bank holiday",
+    "date": "2027-05-31"
+   },
+   {
+    "name": "INSET day (sample)",
+    "date": "2027-07-02"
+   }
+  ],
+  "half_terms": [
+   {
+    "name": "Summer half term",
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  ]
+ },
+ "staff": [
+  {
+   "id": "T-014",
+   "name": "Ms Patel",
+   "subject": "Maths",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-016",
+   "name": "Mr Singh",
+   "subject": "Maths",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-018",
+   "name": "Mr Evans",
+   "subject": "Maths",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-019",
+   "name": "Ms Nowak",
+   "subject": "Maths",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-001",
+   "name": "Ms Bennett",
+   "subject": "English",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-002",
+   "name": "Mr Adeyemi",
+   "subject": "English",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-003",
+   "name": "Ms Fraser",
+   "subject": "English",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-004",
+   "name": "Mr Kowalski",
+   "subject": "English",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-022",
+   "name": "Mr Ahmed",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-025",
+   "name": "Ms Reid",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-026",
+   "name": "Dr Hughes",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-027",
+   "name": "Ms Lindqvist",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-028",
+   "name": "Mr Osei",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-009",
+   "name": "Mr Hassan",
+   "subject": "Geography",
+   "status": "INACTIVE",
+   "left": "2026-11-30"
+  },
+  {
+   "id": "T-017",
+   "name": "Ms Okafor",
+   "subject": "Geography",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-010",
+   "name": "Mr Tran",
+   "subject": "Geography",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-011",
+   "name": "Ms Marlow",
+   "subject": "History",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-012",
+   "name": "Mr Chaudhry",
+   "subject": "History",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-031",
+   "name": "Ms Clarke",
+   "subject": "Art",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-033",
+   "name": "Mr Dunn",
+   "subject": "Art",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-035",
+   "name": "Ms Valdez",
+   "subject": "Music",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-038",
+   "name": "Mr Brennan",
+   "subject": "PE",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-039",
+   "name": "Ms Yilmaz",
+   "subject": "PE",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-041",
+   "name": "Mr Park",
+   "subject": "Computing",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-042",
+   "name": "Ms Adeleke",
+   "subject": "Computing",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-045",
+   "name": "Ms Dubois",
+   "subject": "French",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-046",
+   "name": "Mr Garcia",
+   "subject": "French",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-041",
+   "name": "Ms Fiona Kerr",
+   "subject": "Computing",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-052",
+   "name": "Ms R. Reid",
+   "subject": "Science",
+   "status": "ACTIVE",
+   "left": null
+  },
+  {
+   "id": "T-040",
+   "name": "Mr Daniel Lewis",
+   "subject": "PE",
+   "status": "SUSPENDED",
+   "left": null
+  }
+ ],
+ "rooms": [
+  {
+   "id": "Room 1",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 2",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 3",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Room 4",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 5",
+   "type": "classroom",
+   "capacity": 32
+  },
+  {
+   "id": "Room 6",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 7",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 8",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Room 9",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 10",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 11",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Room 12",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 13",
+   "type": "classroom",
+   "capacity": 32
+  },
+  {
+   "id": "Room 14",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 15",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 16",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Room 17",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 18",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 19",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Room 20",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 21",
+   "type": "classroom",
+   "capacity": 32
+  },
+  {
+   "id": "Room 22",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 23",
+   "type": "classroom",
+   "capacity": 30
+  },
+  {
+   "id": "Room 24",
+   "type": "classroom",
+   "capacity": 28
+  },
+  {
+   "id": "Lab 1",
+   "type": "lab",
+   "capacity": 24
+  },
+  {
+   "id": "Lab 2",
+   "type": "lab",
+   "capacity": 24
+  },
+  {
+   "id": "Lab 3",
+   "type": "lab",
+   "capacity": 24
+  },
+  {
+   "id": "Lab 4",
+   "type": "lab",
+   "capacity": 20
+  },
+  {
+   "id": "Art Studio",
+   "type": "studio",
+   "capacity": 26
+  },
+  {
+   "id": "Music Room",
+   "type": "music",
+   "capacity": 30
+  },
+  {
+   "id": "Sports Hall",
+   "type": "hall",
+   "capacity": 60
+  },
+  {
+   "id": "Computer Suite 1",
+   "type": "computing",
+   "capacity": 28
+  },
+  {
+   "id": "Computer Suite 2",
+   "type": "computing",
+   "capacity": 24
+  },
+  {
+   "id": "Library",
+   "type": "library",
+   "capacity": 40
+  }
+ ],
+ "classes": [
+  {
+   "id": "7M1",
+   "name": "Year 7 Maths (set 1)",
+   "year": 7,
+   "subject": "Maths",
+   "teacher_id": "T-016",
+   "room_id": "Room 9",
+   "size": 19
+  },
+  {
+   "id": "7M2",
+   "name": "Year 7 Maths (set 2)",
+   "year": 7,
+   "subject": "Maths",
+   "teacher_id": "T-018",
+   "room_id": "Room 10",
+   "size": 22
+  },
+  {
+   "id": "7E1",
+   "name": "Year 7 English (set 1)",
+   "year": 7,
+   "subject": "English",
+   "teacher_id": "T-001",
+   "room_id": "Room 1",
+   "size": 30
+  },
+  {
+   "id": "7E2",
+   "name": "Year 7 English (set 2)",
+   "year": 7,
+   "subject": "English",
+   "teacher_id": "T-002",
+   "room_id": "Room 2",
+   "size": 19
+  },
+  {
+   "id": "7S1",
+   "name": "Year 7 Science (set 1)",
+   "year": 7,
+   "subject": "Science",
+   "teacher_id": "T-022",
+   "room_id": "Lab 1",
+   "size": 18
+  },
+  {
+   "id": "7S2",
+   "name": "Year 7 Science (set 2)",
+   "year": 7,
+   "subject": "Science",
+   "teacher_id": "T-025",
+   "room_id": "Lab 2",
+   "size": 21
+  },
+  {
+   "id": "7G1",
+   "name": "Year 7 Geography",
+   "year": 7,
+   "subject": "Geography",
+   "teacher_id": "T-017",
+   "room_id": "Room 15",
+   "size": 22
+  },
+  {
+   "id": "7H1",
+   "name": "Year 7 History",
+   "year": 7,
+   "subject": "History",
+   "teacher_id": "T-011",
+   "room_id": "Room 18",
+   "size": 27
+  },
+  {
+   "id": "7F1",
+   "name": "Year 7 French",
+   "year": 7,
+   "subject": "French",
+   "teacher_id": "T-045",
+   "room_id": "Room 21",
+   "size": 25
+  },
+  {
+   "id": "7A1",
+   "name": "Year 7 Art",
+   "year": 7,
+   "subject": "Art",
+   "teacher_id": "T-031",
+   "room_id": "Art Studio",
+   "size": 21
+  },
+  {
+   "id": "7U1",
+   "name": "Year 7 Music",
+   "year": 7,
+   "subject": "Music",
+   "teacher_id": "T-035",
+   "room_id": "Music Room",
+   "size": 19
+  },
+  {
+   "id": "7P1",
+   "name": "Year 7 PE",
+   "year": 7,
+   "subject": "PE",
+   "teacher_id": "T-038",
+   "room_id": "Sports Hall",
+   "size": 25
+  },
+  {
+   "id": "7C1",
+   "name": "Year 7 Computing",
+   "year": 7,
+   "subject": "Computing",
+   "teacher_id": "T-041",
+   "room_id": "Computer Suite 1",
+   "size": 24
+  },
+  {
+   "id": "8M1",
+   "name": "Year 8 Maths (set 1)",
+   "year": 8,
+   "subject": "Maths",
+   "teacher_id": "T-014",
+   "room_id": "Room 12",
+   "size": 22
+  },
+  {
+   "id": "8M2",
+   "name": "Year 8 Maths (set 2)",
+   "year": 8,
+   "subject": "Maths",
+   "teacher_id": "T-018",
+   "room_id": "Room 12",
+   "size": 22
+  },
+  {
+   "id": "8E1",
+   "name": "Year 8 English (set 1)",
+   "year": 8,
+   "subject": "English",
+   "teacher_id": "T-003",
+   "room_id": "Room 3",
+   "size": 18
+  },
+  {
+   "id": "8E2",
+   "name": "Year 8 English (set 2)",
+   "year": 8,
+   "subject": "English",
+   "teacher_id": "T-004",
+   "room_id": "Room 4",
+   "size": 18
+  },
+  {
+   "id": "8S1",
+   "name": "Year 8 Science (set 1)",
+   "year": 8,
+   "subject": "Science",
+   "teacher_id": "T-026",
+   "room_id": "Lab 3",
+   "size": 21
+  },
+  {
+   "id": "8S2",
+   "name": "Year 8 Science (set 2)",
+   "year": 8,
+   "subject": "Science",
+   "teacher_id": "T-027",
+   "room_id": "Lab 4",
+   "size": 20
+  },
+  {
+   "id": "8G1",
+   "name": "Year 8 Geography",
+   "year": 8,
+   "subject": "Geography",
+   "teacher_id": "T-010",
+   "room_id": "Room 16",
+   "size": 24
+  },
+  {
+   "id": "8H1",
+   "name": "Year 8 History",
+   "year": 8,
+   "subject": "History",
+   "teacher_id": "T-012",
+   "room_id": "Room 19",
+   "size": 18
+  },
+  {
+   "id": "8F1",
+   "name": "Year 8 French",
+   "year": 8,
+   "subject": "French",
+   "teacher_id": "T-046",
+   "room_id": "Room 22",
+   "size": 28
+  },
+  {
+   "id": "8A1",
+   "name": "Year 8 Art",
+   "year": 8,
+   "subject": "Art",
+   "teacher_id": "T-033",
+   "room_id": "Art Studio",
+   "size": 26
+  },
+  {
+   "id": "8U1",
+   "name": "Year 8 Music",
+   "year": 8,
+   "subject": "Music",
+   "teacher_id": "T-035",
+   "room_id": "Music Room",
+   "size": 26
+  },
+  {
+   "id": "8P1",
+   "name": "Year 8 PE",
+   "year": 8,
+   "subject": "PE",
+   "teacher_id": "T-039",
+   "room_id": "Sports Hall",
+   "size": 28
+  },
+  {
+   "id": "8C1",
+   "name": "Year 8 Computing",
+   "year": 8,
+   "subject": "Computing",
+   "teacher_id": "T-042",
+   "room_id": "Computer Suite 2",
+   "size": 19
+  },
+  {
+   "id": "9M1",
+   "name": "Year 9 Maths (set 1)",
+   "year": 9,
+   "subject": "Maths",
+   "teacher_id": "T-014",
+   "room_id": "Room 13",
+   "size": 29
+  },
+  {
+   "id": "9M2",
+   "name": "Year 9 Maths (set 2)",
+   "year": 9,
+   "subject": "Maths",
+   "teacher_id": "T-019",
+   "room_id": "Room 14",
+   "size": 21
+  },
+  {
+   "id": "9E1",
+   "name": "Year 9 English (set 1)",
+   "year": 9,
+   "subject": "English",
+   "teacher_id": "T-001",
+   "room_id": "Room 5",
+   "size": 20
+  },
+  {
+   "id": "9E2",
+   "name": "Year 9 English (set 2)",
+   "year": 9,
+   "subject": "English",
+   "teacher_id": "T-002",
+   "room_id": "Room 6",
+   "size": 18
+  },
+  {
+   "id": "9S1",
+   "name": "Year 9 Science (set 1)",
+   "year": 9,
+   "subject": "Science",
+   "teacher_id": "T-028",
+   "room_id": "Lab 1",
+   "size": 24
+  },
+  {
+   "id": "9S2",
+   "name": "Year 9 Science (set 2)",
+   "year": 9,
+   "subject": "Science",
+   "teacher_id": "T-022",
+   "room_id": "Lab 2",
+   "size": 20
+  },
+  {
+   "id": "9G1",
+   "name": "Year 9 Geography",
+   "year": 9,
+   "subject": "Geography",
+   "teacher_id": "T-017",
+   "room_id": "Room 17",
+   "size": 24
+  },
+  {
+   "id": "9H1",
+   "name": "Year 9 History",
+   "year": 9,
+   "subject": "History",
+   "teacher_id": "T-011",
+   "room_id": "Room 20",
+   "size": 19
+  },
+  {
+   "id": "9F1",
+   "name": "Year 9 French",
+   "year": 9,
+   "subject": "French",
+   "teacher_id": "T-045",
+   "room_id": "Room 21",
+   "size": 26
+  },
+  {
+   "id": "9A1",
+   "name": "Year 9 Art",
+   "year": 9,
+   "subject": "Art",
+   "teacher_id": "T-031",
+   "room_id": "Art Studio",
+   "size": 23
+  },
+  {
+   "id": "9U1",
+   "name": "Year 9 Music",
+   "year": 9,
+   "subject": "Music",
+   "teacher_id": "T-035",
+   "room_id": "Music Room",
+   "size": 22
+  },
+  {
+   "id": "9P1",
+   "name": "Year 9 PE",
+   "year": 9,
+   "subject": "PE",
+   "teacher_id": "T-038",
+   "room_id": "Sports Hall",
+   "size": 18
+  },
+  {
+   "id": "9C1",
+   "name": "Year 9 Computing",
+   "year": 9,
+   "subject": "Computing",
+   "teacher_id": "T-041",
+   "room_id": "Computer Suite 1",
+   "size": 20
+  },
+  {
+   "id": "10M1",
+   "name": "Year 10 Maths (set 1)",
+   "year": 10,
+   "subject": "Maths",
+   "teacher_id": "T-014",
+   "room_id": "Room 9",
+   "size": 24
+  },
+  {
+   "id": "10M2",
+   "name": "Year 10 Maths (set 2)",
+   "year": 10,
+   "subject": "Maths",
+   "teacher_id": "T-019",
+   "room_id": "Room 10",
+   "size": 18
+  },
+  {
+   "id": "10E1",
+   "name": "Year 10 English (set 1)",
+   "year": 10,
+   "subject": "English",
+   "teacher_id": "T-003",
+   "room_id": "Room 7",
+   "size": 23
+  },
+  {
+   "id": "10E2",
+   "name": "Year 10 English (set 2)",
+   "year": 10,
+   "subject": "English",
+   "teacher_id": "T-004",
+   "room_id": "Room 8",
+   "size": 23
+  },
+  {
+   "id": "10S1",
+   "name": "Year 10 Science (set 1)",
+   "year": 10,
+   "subject": "Science",
+   "teacher_id": "T-025",
+   "room_id": "Lab 3",
+   "size": 23
+  },
+  {
+   "id": "10S2",
+   "name": "Year 10 Science (set 2)",
+   "year": 10,
+   "subject": "Science",
+   "teacher_id": "T-026",
+   "room_id": "Lab 4",
+   "size": 19
+  },
+  {
+   "id": "10G1",
+   "name": "Year 10 Geography",
+   "year": 10,
+   "subject": "Geography",
+   "teacher_id": "T-010",
+   "room_id": "Room 15",
+   "size": 28
+  },
+  {
+   "id": "10H1",
+   "name": "Year 10 History",
+   "year": 10,
+   "subject": "History",
+   "teacher_id": "T-012",
+   "room_id": "Room 18",
+   "size": 20
+  },
+  {
+   "id": "10F1",
+   "name": "Year 10 French",
+   "year": 10,
+   "subject": "French",
+   "teacher_id": "T-046",
+   "room_id": "Room 22",
+   "size": 20
+  },
+  {
+   "id": "10A1",
+   "name": "Year 10 Art",
+   "year": 10,
+   "subject": "Art",
+   "teacher_id": "T-033",
+   "room_id": "Art Studio",
+   "size": 19
+  },
+  {
+   "id": "10P1",
+   "name": "Year 10 PE",
+   "year": 10,
+   "subject": "PE",
+   "teacher_id": "T-039",
+   "room_id": "Sports Hall",
+   "size": 18
+  },
+  {
+   "id": "10C1",
+   "name": "Year 10 Computing",
+   "year": 10,
+   "subject": "Computing",
+   "teacher_id": "T-042",
+   "room_id": "Computer Suite 2",
+   "size": 23
+  },
+  {
+   "id": "11M1",
+   "name": "Year 11 Maths (set 1)",
+   "year": 11,
+   "subject": "Maths",
+   "teacher_id": "T-016",
+   "room_id": "Room 11",
+   "size": 19
+  },
+  {
+   "id": "11M2",
+   "name": "Year 11 Maths (set 2)",
+   "year": 11,
+   "subject": "Maths",
+   "teacher_id": "T-018",
+   "room_id": "Room 12",
+   "size": 24
+  },
+  {
+   "id": "11E1",
+   "name": "Year 11 English (set 1)",
+   "year": 11,
+   "subject": "English",
+   "teacher_id": "T-001",
+   "room_id": "Room 1",
+   "size": 21
+  },
+  {
+   "id": "11E2",
+   "name": "Year 11 English (set 2)",
+   "year": 11,
+   "subject": "English",
+   "teacher_id": "T-002",
+   "room_id": "Room 2",
+   "size": 25
+  },
+  {
+   "id": "11S1",
+   "name": "Year 11 Science (set 1)",
+   "year": 11,
+   "subject": "Science",
+   "teacher_id": "T-027",
+   "room_id": "Lab 1",
+   "size": 19
+  },
+  {
+   "id": "11S2",
+   "name": "Year 11 Science (set 2)",
+   "year": 11,
+   "subject": "Science",
+   "teacher_id": "T-028",
+   "room_id": "Lab 2",
+   "size": 20
+  },
+  {
+   "id": "11G1",
+   "name": "Year 11 Geography",
+   "year": 11,
+   "subject": "Geography",
+   "teacher_id": "T-017",
+   "room_id": "Room 16",
+   "size": 24
+  },
+  {
+   "id": "11H1",
+   "name": "Year 11 History",
+   "year": 11,
+   "subject": "History",
+   "teacher_id": "T-011",
+   "room_id": "Room 19",
+   "size": 28
+  },
+  {
+   "id": "11F1",
+   "name": "Year 11 French",
+   "year": 11,
+   "subject": "French",
+   "teacher_id": "T-045",
+   "room_id": "Room 21",
+   "size": 26
+  },
+  {
+   "id": "11A1",
+   "name": "Year 11 Art",
+   "year": 11,
+   "subject": "Art",
+   "teacher_id": "T-031",
+   "room_id": "Art Studio",
+   "size": 21
+  },
+  {
+   "id": "11P1",
+   "name": "Year 11 PE",
+   "year": 11,
+   "subject": "PE",
+   "teacher_id": "T-038",
+   "room_id": "Sports Hall",
+   "size": 24
+  },
+  {
+   "id": "11C1",
+   "name": "Year 11 Computing",
+   "year": 11,
+   "subject": "Computing",
+   "teacher_id": "T-041",
+   "room_id": "Computer Suite 1",
+   "size": 24
+  },
+  {
+   "id": "12M1",
+   "name": "Year 12 Maths (set 1)",
+   "year": 12,
+   "subject": "Maths",
+   "teacher_id": "T-018",
+   "room_id": "Room 13",
+   "size": 28
+  },
+  {
+   "id": "12S1",
+   "name": "Year 12 Science (set 1)",
+   "year": 12,
+   "subject": "Science",
+   "teacher_id": "T-022",
+   "room_id": "Lab 3",
+   "size": 19
+  },
+  {
+   "id": "12E1",
+   "name": "Year 12 English (set 1)",
+   "year": 12,
+   "subject": "English",
+   "teacher_id": "T-001",
+   "room_id": "Room 3",
+   "size": 21
+  },
+  {
+   "id": "12H1",
+   "name": "Year 12 History",
+   "year": 12,
+   "subject": "History",
+   "teacher_id": "T-011",
+   "room_id": "Room 20",
+   "size": 21
+  },
+  {
+   "id": "13M1",
+   "name": "Year 13 Maths (set 1)",
+   "year": 13,
+   "subject": "Maths",
+   "teacher_id": "T-019",
+   "room_id": "Room 14",
+   "size": 24
+  },
+  {
+   "id": "13S1",
+   "name": "Year 13 Science (set 1)",
+   "year": 13,
+   "subject": "Science",
+   "teacher_id": "T-026",
+   "room_id": "Lab 4",
+   "size": 20
+  },
+  {
+   "id": "10G9",
+   "name": "Year 10 Geography (set 9)",
+   "year": 10,
+   "subject": "Geography",
+   "teacher_id": "T-009",
+   "room_id": "Room 17",
+   "size": 22
+  },
+  {
+   "id": "9H9",
+   "name": "Year 9 History (set 9)",
+   "year": 9,
+   "subject": "History",
+   "teacher_id": "T-061",
+   "room_id": "Room 19",
+   "size": 24
+  },
+  {
+   "id": "8C9",
+   "name": "Year 8 Computing (set 9)",
+   "year": 8,
+   "subject": "Computing",
+   "teacher_id": "T-042",
+   "room_id": "Computer Suite 3",
+   "size": 22
+  },
+  {
+   "id": "7F9",
+   "name": "Year 7 French (set 9)",
+   "year": 7,
+   "subject": "French",
+   "teacher_id": "T-046",
+   "room_id": "Room 21",
+   "size": -3
+  },
+  {
+   "id": "11S9",
+   "name": "Year 11 Science (set 9)",
+   "year": 11,
+   "subject": "Science",
+   "teacher_id": "T-028",
+   "room_id": "Lab 4",
+   "size": 34
+  },
+  {
+   "id": "10K1",
+   "name": "Year 10 Chemistry",
+   "year": 10,
+   "subject": "Chemistry",
+   "teacher_id": "T-033",
+   "room_id": "Lab 2",
+   "size": 22
+  },
+  {
+   "id": "7M3",
+   "name": "Year 7 Maths (set 3)",
+   "year": 7,
+   "subject": "Maths",
+   "teacher_id": "T-018",
+   "room_id": "Room 3",
+   "size": 20
+  }
+ ],
+ "timetable": [
+  {
+   "id": "TT001",
+   "class_id": "7M1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 9",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT002",
+   "class_id": "7M1",
+   "day": "Wednesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 9",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT003",
+   "class_id": "7M1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 9",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT004",
+   "class_id": "7M2",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 10",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT005",
+   "class_id": "7M2",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 10",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT006",
+   "class_id": "7M2",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 10",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT007",
+   "class_id": "7E1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT008",
+   "class_id": "7E1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT009",
+   "class_id": "7E1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT010",
+   "class_id": "7E2",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT011",
+   "class_id": "7E2",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT012",
+   "class_id": "7E2",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT013",
+   "class_id": "7S1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 1",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT014",
+   "class_id": "7S1",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 1",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT015",
+   "class_id": "7S1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 1",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT016",
+   "class_id": "7S2",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 2",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT017",
+   "class_id": "7S2",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 2",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT018",
+   "class_id": "7S2",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 2",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT019",
+   "class_id": "7G1",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 15",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT020",
+   "class_id": "7G1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 15",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT021",
+   "class_id": "7H1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 18",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT022",
+   "class_id": "7H1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 18",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT023",
+   "class_id": "7F1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT024",
+   "class_id": "7F1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT025",
+   "class_id": "7A1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT026",
+   "class_id": "7A1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT027",
+   "class_id": "7U1",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT028",
+   "class_id": "7U1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT029",
+   "class_id": "7P1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT030",
+   "class_id": "7P1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT031",
+   "class_id": "7C1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT032",
+   "class_id": "7C1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT033",
+   "class_id": "8M1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 12",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT034",
+   "class_id": "8M1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 12",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT035",
+   "class_id": "8M1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 12",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT036",
+   "class_id": "8M2",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT037",
+   "class_id": "8M2",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT038",
+   "class_id": "8M2",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT039",
+   "class_id": "8E1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 3",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT040",
+   "class_id": "8E1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 3",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT041",
+   "class_id": "8E1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 3",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT042",
+   "class_id": "8E2",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 4",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT043",
+   "class_id": "8E2",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 4",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT044",
+   "class_id": "8E2",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 4",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT045",
+   "class_id": "8S1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 3",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT046",
+   "class_id": "8S1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 3",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT047",
+   "class_id": "8S1",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 3",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT048",
+   "class_id": "8S2",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 4",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT049",
+   "class_id": "8S2",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 4",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT050",
+   "class_id": "8S2",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 4",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT051",
+   "class_id": "8G1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 16",
+   "teacher_id": "T-010"
+  },
+  {
+   "id": "TT052",
+   "class_id": "8G1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 16",
+   "teacher_id": "T-010"
+  },
+  {
+   "id": "TT053",
+   "class_id": "8H1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 19",
+   "teacher_id": "T-012"
+  },
+  {
+   "id": "TT054",
+   "class_id": "8H1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 19",
+   "teacher_id": "T-012"
+  },
+  {
+   "id": "TT055",
+   "class_id": "8F1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 22",
+   "teacher_id": "T-046"
+  },
+  {
+   "id": "TT056",
+   "class_id": "8F1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 22",
+   "teacher_id": "T-046"
+  },
+  {
+   "id": "TT057",
+   "class_id": "8A1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Art Studio",
+   "teacher_id": "T-033"
+  },
+  {
+   "id": "TT058",
+   "class_id": "8A1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Art Studio",
+   "teacher_id": "T-033"
+  },
+  {
+   "id": "TT059",
+   "class_id": "8U1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT060",
+   "class_id": "8U1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT061",
+   "class_id": "8P1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-039"
+  },
+  {
+   "id": "TT062",
+   "class_id": "8P1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-039"
+  },
+  {
+   "id": "TT063",
+   "class_id": "8C1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Computer Suite 2",
+   "teacher_id": "T-042"
+  },
+  {
+   "id": "TT064",
+   "class_id": "8C1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Computer Suite 2",
+   "teacher_id": "T-042"
+  },
+  {
+   "id": "TT065",
+   "class_id": "9M1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 13",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT066",
+   "class_id": "9M1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 13",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT067",
+   "class_id": "9M1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 13",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT068",
+   "class_id": "9M2",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT069",
+   "class_id": "9M2",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT070",
+   "class_id": "9M2",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT071",
+   "class_id": "9E1",
+   "day": "Friday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 5",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT072",
+   "class_id": "9E1",
+   "day": "Wednesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 5",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT073",
+   "class_id": "9E1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 5",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT074",
+   "class_id": "9E2",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 6",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT075",
+   "class_id": "9E2",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 6",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT076",
+   "class_id": "9E2",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 6",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT077",
+   "class_id": "9S1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 1",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT078",
+   "class_id": "9S1",
+   "day": "Friday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 1",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT079",
+   "class_id": "9S1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 1",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT080",
+   "class_id": "9S2",
+   "day": "Wednesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 2",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT081",
+   "class_id": "9S2",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 2",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT082",
+   "class_id": "9S2",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 2",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT083",
+   "class_id": "9G1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 17",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT084",
+   "class_id": "9G1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 17",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT085",
+   "class_id": "9H1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 20",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT086",
+   "class_id": "9H1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 20",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT087",
+   "class_id": "9F1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT088",
+   "class_id": "9F1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT089",
+   "class_id": "9A1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT090",
+   "class_id": "9A1",
+   "day": "Friday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT091",
+   "class_id": "9U1",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT092",
+   "class_id": "9U1",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Music Room",
+   "teacher_id": "T-035"
+  },
+  {
+   "id": "TT093",
+   "class_id": "9P1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT094",
+   "class_id": "9P1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT095",
+   "class_id": "9C1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT096",
+   "class_id": "9C1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT097",
+   "class_id": "10M1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 9",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT098",
+   "class_id": "10M1",
+   "day": "Friday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 9",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT099",
+   "class_id": "10M1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 9",
+   "teacher_id": "T-014"
+  },
+  {
+   "id": "TT100",
+   "class_id": "10M2",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 10",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT101",
+   "class_id": "10M2",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 10",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT102",
+   "class_id": "10M2",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 10",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT103",
+   "class_id": "10E1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 7",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT104",
+   "class_id": "10E1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 7",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT105",
+   "class_id": "10E1",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 7",
+   "teacher_id": "T-003"
+  },
+  {
+   "id": "TT106",
+   "class_id": "10E2",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 8",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT107",
+   "class_id": "10E2",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 8",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT108",
+   "class_id": "10E2",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 8",
+   "teacher_id": "T-004"
+  },
+  {
+   "id": "TT109",
+   "class_id": "10S1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 3",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT110",
+   "class_id": "10S1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 3",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT111",
+   "class_id": "10S1",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 3",
+   "teacher_id": "T-025"
+  },
+  {
+   "id": "TT112",
+   "class_id": "10S2",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT113",
+   "class_id": "10S2",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT114",
+   "class_id": "10S2",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT115",
+   "class_id": "10G1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 15",
+   "teacher_id": "T-010"
+  },
+  {
+   "id": "TT116",
+   "class_id": "10G1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 15",
+   "teacher_id": "T-010"
+  },
+  {
+   "id": "TT117",
+   "class_id": "10H1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 18",
+   "teacher_id": "T-012"
+  },
+  {
+   "id": "TT118",
+   "class_id": "10H1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 18",
+   "teacher_id": "T-012"
+  },
+  {
+   "id": "TT119",
+   "class_id": "10F1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 22",
+   "teacher_id": "T-046"
+  },
+  {
+   "id": "TT120",
+   "class_id": "10F1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 22",
+   "teacher_id": "T-046"
+  },
+  {
+   "id": "TT121",
+   "class_id": "10A1",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Art Studio",
+   "teacher_id": "T-033"
+  },
+  {
+   "id": "TT122",
+   "class_id": "10A1",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Art Studio",
+   "teacher_id": "T-033"
+  },
+  {
+   "id": "TT123",
+   "class_id": "10P1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-039"
+  },
+  {
+   "id": "TT124",
+   "class_id": "10P1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-039"
+  },
+  {
+   "id": "TT125",
+   "class_id": "10C1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Computer Suite 2",
+   "teacher_id": "T-042"
+  },
+  {
+   "id": "TT126",
+   "class_id": "10C1",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Computer Suite 2",
+   "teacher_id": "T-042"
+  },
+  {
+   "id": "TT127",
+   "class_id": "11M1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 11",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT128",
+   "class_id": "11M1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 11",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT129",
+   "class_id": "11M1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 11",
+   "teacher_id": "T-016"
+  },
+  {
+   "id": "TT130",
+   "class_id": "11M2",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT131",
+   "class_id": "11M2",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT132",
+   "class_id": "11M2",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 12",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT133",
+   "class_id": "11E1",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT134",
+   "class_id": "11E1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT135",
+   "class_id": "11E1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 1",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT136",
+   "class_id": "11E2",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT137",
+   "class_id": "11E2",
+   "day": "Thursday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT138",
+   "class_id": "11E2",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 2",
+   "teacher_id": "T-002"
+  },
+  {
+   "id": "TT139",
+   "class_id": "11S1",
+   "day": "Thursday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 1",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT140",
+   "class_id": "11S1",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 1",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT141",
+   "class_id": "11S1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Lab 1",
+   "teacher_id": "T-027"
+  },
+  {
+   "id": "TT142",
+   "class_id": "11S2",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 2",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT143",
+   "class_id": "11S2",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Lab 2",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT144",
+   "class_id": "11S2",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 2",
+   "teacher_id": "T-028"
+  },
+  {
+   "id": "TT145",
+   "class_id": "11G1",
+   "day": "Monday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 16",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT146",
+   "class_id": "11G1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 16",
+   "teacher_id": "T-017"
+  },
+  {
+   "id": "TT147",
+   "class_id": "11H1",
+   "day": "Monday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 19",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT148",
+   "class_id": "11H1",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 19",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT149",
+   "class_id": "11F1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT150",
+   "class_id": "11F1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 21",
+   "teacher_id": "T-045"
+  },
+  {
+   "id": "TT151",
+   "class_id": "11A1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT152",
+   "class_id": "11A1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Art Studio",
+   "teacher_id": "T-031"
+  },
+  {
+   "id": "TT153",
+   "class_id": "11P1",
+   "day": "Wednesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT154",
+   "class_id": "11P1",
+   "day": "Monday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Sports Hall",
+   "teacher_id": "T-038"
+  },
+  {
+   "id": "TT155",
+   "class_id": "11C1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT156",
+   "class_id": "11C1",
+   "day": "Tuesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Computer Suite 1",
+   "teacher_id": "T-041"
+  },
+  {
+   "id": "TT157",
+   "class_id": "12M1",
+   "day": "Friday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 13",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT158",
+   "class_id": "12M1",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 13",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT159",
+   "class_id": "12M1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 13",
+   "teacher_id": "T-018"
+  },
+  {
+   "id": "TT160",
+   "class_id": "12S1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 3",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT161",
+   "class_id": "12S1",
+   "day": "Wednesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 3",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT162",
+   "class_id": "12S1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 3",
+   "teacher_id": "T-022"
+  },
+  {
+   "id": "TT163",
+   "class_id": "12E1",
+   "day": "Thursday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 3",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT164",
+   "class_id": "12E1",
+   "day": "Tuesday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 3",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT165",
+   "class_id": "12E1",
+   "day": "Wednesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 3",
+   "teacher_id": "T-001"
+  },
+  {
+   "id": "TT166",
+   "class_id": "12H1",
+   "day": "Wednesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 20",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT167",
+   "class_id": "12H1",
+   "day": "Friday",
+   "slot": "P1",
+   "start": "09:00",
+   "end": "10:00",
+   "room_id": "Room 20",
+   "teacher_id": "T-011"
+  },
+  {
+   "id": "TT168",
+   "class_id": "13M1",
+   "day": "Wednesday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT169",
+   "class_id": "13M1",
+   "day": "Tuesday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT170",
+   "class_id": "13M1",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 14",
+   "teacher_id": "T-019"
+  },
+  {
+   "id": "TT171",
+   "class_id": "13S1",
+   "day": "Friday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT172",
+   "class_id": "13S1",
+   "day": "Monday",
+   "slot": "P3",
+   "start": "13:15",
+   "end": "14:15",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT173",
+   "class_id": "13S1",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Lab 4",
+   "teacher_id": "T-026"
+  },
+  {
+   "id": "TT174",
+   "class_id": "10G9",
+   "day": "Thursday",
+   "slot": "P4",
+   "start": "14:25",
+   "end": "15:25",
+   "room_id": "Room 17",
+   "teacher_id": "T-009"
+  },
+  {
+   "id": "TT175",
+   "class_id": "10X1",
+   "day": "Tuesday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 1",
+   "teacher_id": "T-012"
+  },
+  {
+   "id": "TT176",
+   "class_id": "7M3",
+   "day": "Friday",
+   "slot": "P2",
+   "start": "10:45",
+   "end": "11:45",
+   "room_id": "Room 3",
+   "teacher_id": "T-018"
+  }
+ ],
+ "bookings": [
+  {
+   "id": "B001",
+   "room_id": "Room 11",
+   "date": "2027-05-04",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-039",
+   "class_id": "10P1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B002",
+   "room_id": "Art Studio",
+   "date": "2027-05-04",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-046",
+   "class_id": "8F1",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B003",
+   "room_id": "Room 15",
+   "date": "2027-05-04",
+   "day": "Tuesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-026",
+   "class_id": "13S1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B004",
+   "room_id": "Room 6",
+   "date": "2027-05-04",
+   "day": "Tuesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-018",
+   "class_id": "7M2",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B005",
+   "room_id": "Room 13",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-035",
+   "class_id": "8U1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B006",
+   "room_id": "Room 19",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-011",
+   "class_id": "12H1",
+   "reason": "Coursework support"
+  },
+  {
+   "id": "B007",
+   "room_id": "Room 6",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-016",
+   "class_id": "11M1",
+   "reason": "Extra revision session"
+  },
+  {
+   "id": "B008",
+   "room_id": "Room 8",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-039",
+   "class_id": "10P1",
+   "reason": "Coursework support"
+  },
+  {
+   "id": "B009",
+   "room_id": "Room 13",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-002",
+   "class_id": "7E2",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B010",
+   "room_id": "Room 8",
+   "date": "2027-05-05",
+   "day": "Wednesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-027",
+   "class_id": "8S2",
+   "reason": "Practical assessment"
+  },
+  {
+   "id": "B011",
+   "room_id": "Room 6",
+   "date": "2027-05-06",
+   "day": "Thursday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-041",
+   "class_id": "11C1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B012",
+   "room_id": "Computer Suite 2",
+   "date": "2027-05-06",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-017",
+   "class_id": "7G1",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B013",
+   "room_id": "Room 19",
+   "date": "2027-05-06",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-012",
+   "class_id": "10H1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B014",
+   "room_id": "Sports Hall",
+   "date": "2027-05-07",
+   "day": "Friday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-016",
+   "class_id": "11M1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B015",
+   "room_id": "Art Studio",
+   "date": "2027-05-10",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-011",
+   "class_id": "11H1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B016",
+   "room_id": "Room 24",
+   "date": "2027-05-10",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-039",
+   "class_id": "8P1",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B017",
+   "room_id": "Room 2",
+   "date": "2027-05-10",
+   "day": "Monday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-045",
+   "class_id": "7F1",
+   "reason": "Practical assessment"
+  },
+  {
+   "id": "B018",
+   "room_id": "Room 21",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-014",
+   "class_id": "10M1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B019",
+   "room_id": "Sports Hall",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-010",
+   "class_id": "8G1",
+   "reason": "Coursework support"
+  },
+  {
+   "id": "B020",
+   "room_id": "Room 23",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-046",
+   "class_id": "10F1",
+   "reason": "Mock exam practice"
+  },
+  {
+   "id": "B021",
+   "room_id": "Room 24",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-014",
+   "class_id": "8M1",
+   "reason": "Parents' evening set-up"
+  },
+  {
+   "id": "B022",
+   "room_id": "Room 3",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-022",
+   "class_id": "9S2",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B023",
+   "room_id": "Music Room",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-004",
+   "class_id": "10E2",
+   "reason": "Practical assessment"
+  },
+  {
+   "id": "B024",
+   "room_id": "Room 19",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-012",
+   "class_id": "8H1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B025",
+   "room_id": "Room 14",
+   "date": "2027-05-12",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-012",
+   "class_id": "8H1",
+   "reason": "Practical assessment"
+  },
+  {
+   "id": "B026",
+   "room_id": "Room 22",
+   "date": "2027-05-12",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-003",
+   "class_id": "10E1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B027",
+   "room_id": "Lab 4",
+   "date": "2027-05-13",
+   "day": "Thursday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-010",
+   "class_id": "8G1",
+   "reason": "Parents' evening set-up"
+  },
+  {
+   "id": "B028",
+   "room_id": "Room 8",
+   "date": "2027-05-17",
+   "day": "Monday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-010",
+   "class_id": "10G1",
+   "reason": "Practical assessment"
+  },
+  {
+   "id": "B029",
+   "room_id": "Art Studio",
+   "date": "2027-05-17",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-046",
+   "class_id": "10F1",
+   "reason": "Extra revision session"
+  },
+  {
+   "id": "B030",
+   "room_id": "Room 2",
+   "date": "2027-05-18",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-039",
+   "class_id": "8P1",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B031",
+   "room_id": "Room 15",
+   "date": "2027-05-18",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-003",
+   "class_id": "8E1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B032",
+   "room_id": "Room 9",
+   "date": "2027-05-18",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-002",
+   "class_id": "11E2",
+   "reason": "Mock exam practice"
+  },
+  {
+   "id": "B033",
+   "room_id": "Room 14",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-019",
+   "class_id": "9M2",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B034",
+   "room_id": "Room 18",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-010",
+   "class_id": "8G1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B035",
+   "room_id": "Room 16",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-019",
+   "class_id": "10M2",
+   "reason": "Parents' evening set-up"
+  },
+  {
+   "id": "B036",
+   "room_id": "Library",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-004",
+   "class_id": "10E2",
+   "reason": "Extra revision session"
+  },
+  {
+   "id": "B037",
+   "room_id": "Room 1",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-026",
+   "class_id": "10S2",
+   "reason": "Intervention group"
+  },
+  {
+   "id": "B038",
+   "room_id": "Room 14",
+   "date": "2027-05-20",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-033",
+   "class_id": "10A1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B039",
+   "room_id": "Room 19",
+   "date": "2027-05-20",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-017",
+   "class_id": "11G1",
+   "reason": "Extra revision session"
+  },
+  {
+   "id": "B040",
+   "room_id": "Room 4",
+   "date": "2027-05-20",
+   "day": "Thursday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-010",
+   "class_id": "8G1",
+   "reason": "Extra revision session"
+  },
+  {
+   "id": "B041",
+   "room_id": "Room 31",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-014",
+   "class_id": "8M1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B042",
+   "room_id": "Room 1",
+   "date": "2027-05-12",
+   "day": "Wednesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-077",
+   "class_id": "7E1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B043",
+   "room_id": "Room 1",
+   "date": "2027-05-12",
+   "day": "Wednesday",
+   "start": "14:25",
+   "end": "15:25",
+   "teacher_id": "T-039",
+   "class_id": "7Q1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B044",
+   "room_id": "Room 4",
+   "date": "2027-02-30",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-001",
+   "class_id": "7E1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B045",
+   "room_id": "Room 1",
+   "date": "2027-05-13",
+   "day": "Thursday",
+   "start": "11:45",
+   "end": "10:45",
+   "teacher_id": "T-002",
+   "class_id": "7E2",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B046",
+   "room_id": "Room 1",
+   "date": "2027-05-12",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-003",
+   "class_id": "8E1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B047",
+   "room_id": "Room 1",
+   "date": "2027-05-03",
+   "day": "Monday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-004",
+   "class_id": "8E2",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B048",
+   "room_id": "Room 1",
+   "date": "2027-06-01",
+   "day": "Tuesday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-010",
+   "class_id": "8G1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B049",
+   "room_id": "Room 2",
+   "date": "2027-05-18",
+   "day": "Tuesday",
+   "start": "10:30",
+   "end": "11:30",
+   "teacher_id": "T-025",
+   "class_id": "7S2",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B050",
+   "room_id": "Room 1",
+   "date": "2027-05-19",
+   "day": "Wednesday",
+   "start": "16:00",
+   "end": "17:00",
+   "teacher_id": "T-035",
+   "class_id": "7U1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B051",
+   "room_id": "Room 1",
+   "date": "2027-05-13",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-011",
+   "class_id": "7H1",
+   "reason": "Mock exam practice"
+  },
+  {
+   "id": "B052",
+   "room_id": "Room 1",
+   "date": "2027-05-13",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-012",
+   "class_id": "8H1",
+   "reason": "Group project work"
+  },
+  {
+   "id": "B053",
+   "room_id": "Room 10",
+   "date": "2027-05-17",
+   "day": "Monday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-046",
+   "class_id": "8F1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B054",
+   "room_id": "Room 1",
+   "date": "2027-05-12",
+   "day": "Wednesday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-019",
+   "class_id": "9M2",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B055",
+   "room_id": "Room 2",
+   "date": "2027-05-11",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "teacher_id": "T-009",
+   "class_id": "10G9",
+   "reason": "Catch-up lesson"
+  },
+  {
+   "id": "B056",
+   "room_id": "Room 1",
+   "date": "2027-05-14",
+   "day": "Friday",
+   "start": "13:15",
+   "end": "14:15",
+   "teacher_id": "T-019",
+   "class_id": "7G1",
+   "reason": "Extra session"
+  },
+  {
+   "id": "B001",
+   "room_id": "Room 4",
+   "date": "2027-05-20",
+   "day": "Thursday",
+   "start": "09:00",
+   "end": "10:00",
+   "teacher_id": "T-025",
+   "class_id": "7S2",
+   "reason": "Extra session"
+  }
+ ]
+}

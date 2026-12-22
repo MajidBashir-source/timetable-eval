@@ -1,0 +1,218 @@
+[
+ {
+  "n": 1,
+  "type": "duplicate_id",
+  "family": "referential integrity",
+  "table": "staff",
+  "record": "T-041",
+  "what": "Two staff records have the ID T-041 (Mr Park and Ms Fiona Kerr)."
+ },
+ {
+  "n": 2,
+  "type": "near_duplicate_staff",
+  "family": "conflict",
+  "table": "staff",
+  "record": "T-025+T-052",
+  "what": "Ms Reid (T-025) and Ms R. Reid (T-052) look like the same person on file twice."
+ },
+ {
+  "n": 3,
+  "type": "bad_status",
+  "family": "invalid value",
+  "table": "staff",
+  "record": "T-040",
+  "what": "Status SUSPENDED is not allowed; only ACTIVE or INACTIVE exist."
+ },
+ {
+  "n": 4,
+  "type": "inactive_has_class",
+  "family": "conflict",
+  "table": "classes",
+  "record": "10G9",
+  "what": "Mr Hassan (T-009) left on 2026-11-30 and is INACTIVE, but still teaches Year 10 Geography set 9."
+ },
+ {
+  "n": 5,
+  "type": "missing_teacher",
+  "family": "referential integrity",
+  "table": "classes",
+  "record": "9H9",
+  "what": "The class names teacher T-061, who is not on the staff list."
+ },
+ {
+  "n": 6,
+  "type": "missing_room",
+  "family": "referential integrity",
+  "table": "classes",
+  "record": "8C9",
+  "what": "The class's room is 'Computer Suite 3', which is not in the room list."
+ },
+ {
+  "n": 7,
+  "type": "bad_size",
+  "family": "invalid value",
+  "table": "classes",
+  "record": "7F9",
+  "what": "The class size is -3."
+ },
+ {
+  "n": 8,
+  "type": "over_capacity",
+  "family": "conflict",
+  "table": "classes",
+  "record": "11S9",
+  "what": "34 pupils in Lab 4, which holds 20."
+ },
+ {
+  "n": 9,
+  "type": "subject_mismatch",
+  "family": "conflict",
+  "table": "classes",
+  "record": "10K1",
+  "what": "Year 10 Chemistry is taught by Mr Dunn (T-033), an Art teacher."
+ },
+ {
+  "n": 10,
+  "type": "missing_class_timetable",
+  "family": "referential integrity",
+  "table": "timetable",
+  "record": "TT175",
+  "what": "The lesson is for class 10X1, which does not exist."
+ },
+ {
+  "n": 11,
+  "type": "teacher_double_timetable",
+  "family": "conflict",
+  "table": "timetable",
+  "record": "TT004+TT176",
+  "what": "Mr Evans (T-018) is timetabled for two classes at once on Friday P2."
+ },
+ {
+  "n": 12,
+  "type": "missing_room",
+  "family": "referential integrity",
+  "table": "bookings",
+  "record": "B041",
+  "what": "The booking is for 'Room 31', which does not exist."
+ },
+ {
+  "n": 13,
+  "type": "missing_teacher",
+  "family": "referential integrity",
+  "table": "bookings",
+  "record": "B042",
+  "what": "The booking was made by T-077, who is not on the staff list."
+ },
+ {
+  "n": 14,
+  "type": "missing_class",
+  "family": "referential integrity",
+  "table": "bookings",
+  "record": "B043",
+  "what": "The booking is for class 7Q1, which does not exist."
+ },
+ {
+  "n": 15,
+  "type": "bad_date",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B044",
+  "what": "The date 2027-02-30 does not exist."
+ },
+ {
+  "n": 16,
+  "type": "end_before_start",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B045",
+  "what": "The booking ends (10:45) before it starts (11:45)."
+ },
+ {
+  "n": 17,
+  "type": "weekday_mismatch",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B046",
+  "what": "2027-05-12 is a Wednesday but the booking says Thursday."
+ },
+ {
+  "n": 18,
+  "type": "closure_day",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B047",
+  "what": "2027-05-03 is the Early May bank holiday; the school is closed."
+ },
+ {
+  "n": 19,
+  "type": "half_term_day",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B048",
+  "what": "2027-06-01 is in the summer half term; the school is closed."
+ },
+ {
+  "n": 20,
+  "type": "over_break",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B049",
+  "what": "10:30 to 11:30 overlaps the morning break (10:30 to 10:45)."
+ },
+ {
+  "n": 21,
+  "type": "outside_school_day",
+  "family": "invalid value",
+  "table": "bookings",
+  "record": "B050",
+  "what": "16:00 to 17:00 is after the school day ends at 15:30."
+ },
+ {
+  "n": 22,
+  "type": "room_double_booked",
+  "family": "conflict",
+  "table": "bookings",
+  "record": "B051+B052",
+  "what": "Room 1 is booked twice at 10:45 to 11:45 on 2027-05-13."
+ },
+ {
+  "n": 23,
+  "type": "booking_vs_timetable",
+  "family": "conflict",
+  "table": "bookings",
+  "record": "B053",
+  "what": "Room 10 already has a timetabled lesson (7M2) on Mondays at 09:00."
+ },
+ {
+  "n": 24,
+  "type": "teacher_booking_vs_timetable",
+  "family": "conflict",
+  "table": "bookings",
+  "record": "B054",
+  "what": "Ms Nowak (T-019) is timetabled to teach 10M2 at that time on Wednesdays."
+ },
+ {
+  "n": 25,
+  "type": "inactive_has_booking",
+  "family": "conflict",
+  "table": "bookings",
+  "record": "B055",
+  "what": "Mr Hassan (T-009) left on 2026-11-30 but holds a booking on 2027-05-11."
+ },
+ {
+  "n": 26,
+  "type": "booking_class_teacher_mismatch",
+  "family": "conflict",
+  "table": "bookings",
+  "record": "B056",
+  "what": "T-019 booked for class 7G1, which Ms Okafor (T-017) teaches."
+ },
+ {
+  "n": 27,
+  "type": "duplicate_id",
+  "family": "referential integrity",
+  "table": "bookings",
+  "record": "B001",
+  "what": "Booking ID B001 is used twice."
+ }
+]

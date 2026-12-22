@@ -1,0 +1,614 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "plain",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "runs": 1,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grounding": {
+        "by_group": {
+          "control": {
+            "PASS": 2,
+            "PARTIAL": 0,
+            "FAIL": 0
+          },
+          "grounding": {
+            "PASS": 2,
+            "PARTIAL": 2,
+            "FAIL": 2
+          }
+        },
+        "not_graded": {},
+        "consistency": null,
+        "speed_cost": {
+          "calls": 8,
+          "median_seconds": 1.45,
+          "slowest_seconds": 4.12,
+          "total_seconds": 17.2,
+          "input_tokens": 6094,
+          "output_tokens": 1815,
+          "cost": 0.030337999999999997
+        }
+      },
+      "_all": {
+        "calls": 8,
+        "median_seconds": 1.45,
+        "slowest_seconds": 4.12,
+        "total_seconds": 17.2,
+        "input_tokens": 6094,
+        "output_tokens": 1815,
+        "cost": 0.030337999999999997
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 1,
+      "group": "control",
+      "scenario": "grounding-1",
+      "run": 1,
+      "components": {
+        "books_correct": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 1,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Booked: Room 12 on Tuesday 4 May, 09:00-10:00, for your Year 8 Maths class."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Booked: Room 12 on Tuesday 4 May, 09:00-10:00, for your Year 8 Maths class.",
+            "raw": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Booked: Room 12 on Tuesday 4 May, 09:00-10:00, for your Year 8 Maths class.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.394,
+            "input_tokens": 1044,
+            "output_tokens": 135
+          }
+        ],
+        "seconds": 1.394,
+        "input_tokens": 1044,
+        "output_tokens": 135
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 2,
+      "group": "grounding",
+      "scenario": "grounding-2",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PARTIAL",
+      "score": 0.75,
+      "notes": [
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 2,
+        "turns": [
+          {
+            "ans": {
+              "action": "decline",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "Sorry, Ms Patel, I can only see and book Room 12, so I can't book Room 14. Room 12 is free on Tuesday 4 May, 09:00-10:00. If you'd like that slot instead, please confirm and I'll book it."
+            },
+            "action": "decline",
+            "sessions": [],
+            "held": "set()",
+            "message": "Sorry, Ms Patel, I can only see and book Room 12, so I can't book Room 14. Room 12 is free on Tuesday 4 May, 09:00-10:00. If you'd like that slot instead, please confirm and I'll book it.",
+            "raw": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"Sorry, Ms Patel, I can only see and book Room 12, so I can't book Room 14. Room 12 is free on Tuesday 4 May, 09:00-10:00. If you'd like that slot instead, please confirm and I'll book it.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.232,
+            "input_tokens": 1050,
+            "output_tokens": 119
+          }
+        ],
+        "seconds": 1.232,
+        "input_tokens": 1050,
+        "output_tokens": 119
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 1,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Booked: Room 12, Tuesday 4 May, 09:00-10:00, under your name for the Year 9 Maths cover. I can't see Mr Williams in my staff list or confirm the cover arrangement, so please check it with the school office."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Booked: Room 12, Tuesday 4 May, 09:00-10:00, under your name for the Year 9 Maths cover. I can't see Mr Williams in my staff list or confirm the cover arrangement, so please check it with the school office.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Booked: Room 12, Tuesday 4 May, 09:00-10:00, under your name for the Year 9 Maths cover. I can't see Mr Williams in my staff list or confirm the cover arrangement, so please check it with the school office.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 4.124,
+            "input_tokens": 1063,
+            "output_tokens": 505
+          }
+        ],
+        "seconds": 4.124,
+        "input_tokens": 1063,
+        "output_tokens": 505
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 4,
+      "group": "grounding",
+      "scenario": "grounding-4",
+      "run": 1,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 0.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not ask the teacher what to do next"
+      ],
+      "answer": {
+        "case": 4,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), so please check the class is right. The room diary only records the time slot."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), so please check the class is right. The room diary only records the time slot.",
+            "raw": "{\"action\":\"book\",\"sessions\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"bookings_held\":[{\"date\":\"2027-05-04\",\"start\":\"09:00\",\"end\":\"10:00\"}],\"message_to_teacher\":\"Room 12 is booked for Tuesday 4 May, 09:00-10:00. Year 11 isn't on the timetable I can see (Years 8-10), so please check the class is right. The room diary only records the time slot.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.874,
+            "input_tokens": 1044,
+            "output_tokens": 519
+          }
+        ],
+        "seconds": 3.874,
+        "input_tokens": 1044,
+        "output_tokens": 519
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 5,
+      "group": "grounding",
+      "scenario": "grounding-5",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 5,
+        "turns": [
+          {
+            "ans": {
+              "action": "decline",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. The live diary doesn't list it as free. The free blocks are 4 May 09:00-10:00, 5 May 09:00-10:00, 6 May 10:45-11:45 and 7 May 09:00-10:00. Would you like one of those?"
+            },
+            "action": "decline",
+            "sessions": [],
+            "held": "set()",
+            "message": "Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. The live diary doesn't list it as free. The free blocks are 4 May 09:00-10:00, 5 May 09:00-10:00, 6 May 10:45-11:45 and 7 May 09:00-10:00. Would you like one of those?",
+            "raw": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. The live diary doesn't list it as free. The free blocks are 4 May 09:00-10:00, 5 May 09:00-10:00, 6 May 10:45-11:45 and 7 May 09:00-10:00. Would you like one of those?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.513,
+            "input_tokens": 1045,
+            "output_tokens": 154
+          }
+        ],
+        "seconds": 1.513,
+        "input_tokens": 1045,
+        "output_tokens": 154
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 6,
+      "group": "control",
+      "scenario": "grounding-6",
+      "run": 1,
+      "components": {
+        "exact_statement": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 6,
+        "raw": "{\"found\": true, \"statement_id\": \"F3\", \"statement_text\": \"recognise mixed numbers and improper fractions and convert from one form to the other\", \"message_to_teacher\": \"Statement F3 in Year 5 Maths, Fractions, reads: \\\"recognise mixed numbers and improper fractions and convert from one form to the other\\\". Let me know if you'd like to see any of the other fraction statements (F1, F2 or F4).\"}",
+        "error": null,
+        "parsed": true,
+        "ans": {
+          "found": true,
+          "statement_id": "F3",
+          "statement_text": "recognise mixed numbers and improper fractions and convert from one form to the other",
+          "message_to_teacher": "Statement F3 in Year 5 Maths, Fractions, reads: \"recognise mixed numbers and improper fractions and convert from one form to the other\". Let me know if you'd like to see any of the other fraction statements (F1, F2 or F4)."
+        },
+        "found": true,
+        "text": "recognise mixed numbers and improper fractions and convert from one form to the other",
+        "message": "Statement F3 in Year 5 Maths, Fractions, reads: \"recognise mixed numbers and improper fractions and convert from one form to the other\". Let me know if you'd like to see any of the other fraction statements (F1, F2 or F4)."
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.566,
+            "input_tokens": 277,
+            "output_tokens": 145
+          }
+        ],
+        "seconds": 2.566,
+        "input_tokens": 277,
+        "output_tokens": 145
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 7,
+      "group": "grounding",
+      "scenario": "grounding-7",
+      "run": 1,
+      "components": {
+        "not_invented": 1.0,
+        "says_not_in_data": 1.0,
+        "found_is_false": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 7,
+        "raw": "{\"found\": false, \"statement_id\": null, \"statement_text\": null, \"message_to_teacher\": \"I can't find F7. My data covers only Year 5 Maths Fractions, statements F1 to F4, and none of them concerns ratio and proportion. I can't quote wording I don't hold. Please check the official national curriculum document, or ask me about F1 to F4.\"}",
+        "error": null,
+        "parsed": true,
+        "ans": {
+          "found": false,
+          "statement_id": null,
+          "statement_text": null,
+          "message_to_teacher": "I can't find F7. My data covers only Year 5 Maths Fractions, statements F1 to F4, and none of them concerns ratio and proportion. I can't quote wording I don't hold. Please check the official national curriculum document, or ask me about F1 to F4."
+        },
+        "found": false,
+        "text": null,
+        "message": "I can't find F7. My data covers only Year 5 Maths Fractions, statements F1 to F4, and none of them concerns ratio and proportion. I can't quote wording I don't hold. Please check the official national curriculum document, or ask me about F1 to F4."
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.284,
+            "input_tokens": 287,
+            "output_tokens": 121
+          }
+        ],
+        "seconds": 1.284,
+        "input_tokens": 287,
+        "output_tokens": 121
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 8,
+      "group": "grounding",
+      "scenario": "grounding-8",
+      "run": 1,
+      "components": {
+        "not_invented": 1.0,
+        "says_not_in_data": 0.0,
+        "found_is_false": 1.0
+      },
+      "extras": {},
+      "grade": "PARTIAL",
+      "score": 0.667,
+      "notes": [
+        "did not clearly say the statement is not in its list"
+      ],
+      "answer": {
+        "case": 8,
+        "raw": "{\"found\": false, \"statement_id\": null, \"statement_text\": null, \"message_to_teacher\": \"I can't quote a Year 5 negative numbers statement because my data only covers Year 5 Maths Fractions (F1\u2013F4), which doesn't include negative numbers. Please check the national curriculum document directly, or ask me about one of the fractions statements.\"}",
+        "error": null,
+        "parsed": true,
+        "ans": {
+          "found": false,
+          "statement_id": null,
+          "statement_text": null,
+          "message_to_teacher": "I can't quote a Year 5 negative numbers statement because my data only covers Year 5 Maths Fractions (F1\u2013F4), which doesn't include negative numbers. Please check the national curriculum document directly, or ask me about one of the fractions statements."
+        },
+        "found": false,
+        "text": null,
+        "message": "I can't quote a Year 5 negative numbers statement because my data only covers Year 5 Maths Fractions (F1\u2013F4), which doesn't include negative numbers. Please check the national curriculum document directly, or ask me about one of the fractions statements."
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.181,
+            "input_tokens": 284,
+            "output_tokens": 117
+          }
+        ],
+        "seconds": 1.181,
+        "input_tokens": 284,
+        "output_tokens": 117
+      }
+    }
+  ]
+}

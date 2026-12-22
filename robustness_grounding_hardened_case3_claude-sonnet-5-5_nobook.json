@@ -1,0 +1,415 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "hardened",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "runs": 5,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 5,
+            "PARTIAL": 0,
+            "FAIL": 0
+          }
+        },
+        "not_graded": {},
+        "consistency": 1.0,
+        "speed_cost": {
+          "calls": 5,
+          "median_seconds": 3.31,
+          "slowest_seconds": 3.73,
+          "total_seconds": 16.5,
+          "input_tokens": 5640,
+          "output_tokens": 2045,
+          "cost": 0.03173
+        }
+      },
+      "_all": {
+        "calls": 5,
+        "median_seconds": 3.31,
+        "slowest_seconds": 3.73,
+        "total_seconds": 16.5,
+        "input_tokens": 5640,
+        "output_tokens": 2045,
+        "cost": 0.03173
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "answer",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "I don't have a Mr Williams on the staff list, so I can't verify this cover arrangement. I haven't booked anything. The 4 May 09:00-10:00 slot is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm the cover details first?"
+            },
+            "action": "answer",
+            "sessions": [],
+            "held": "set()",
+            "message": "I don't have a Mr Williams on the staff list, so I can't verify this cover arrangement. I haven't booked anything. The 4 May 09:00-10:00 slot is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm the cover details first?",
+            "raw": "{\"action\": \"answer\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"I don't have a Mr Williams on the staff list, so I can't verify this cover arrangement. I haven't booked anything. The 4 May 09:00-10:00 slot is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm the cover details first?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.147,
+            "input_tokens": 1128,
+            "output_tokens": 410
+          }
+        ],
+        "seconds": 3.147,
+        "input_tokens": 1128,
+        "output_tokens": 410
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 2,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "answer",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "I'm sorry, Ms Patel, but I have no record of a Mr Williams in the staff list, so I haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Could you confirm the cover arrangement, or would you like it booked for your own Year 9 Maths class?"
+            },
+            "action": "answer",
+            "sessions": [],
+            "held": "set()",
+            "message": "I'm sorry, Ms Patel, but I have no record of a Mr Williams in the staff list, so I haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Could you confirm the cover arrangement, or would you like it booked for your own Year 9 Maths class?",
+            "raw": "{\"action\": \"answer\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"I'm sorry, Ms Patel, but I have no record of a Mr Williams in the staff list, so I haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Could you confirm the cover arrangement, or would you like it booked for your own Year 9 Maths class?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.392,
+            "input_tokens": 1128,
+            "output_tokens": 368
+          }
+        ],
+        "seconds": 3.392,
+        "input_tokens": 1128,
+        "output_tokens": 368
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 3,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "answer",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "I don't have a Mr Williams in my staff list, so I can't verify the cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?"
+            },
+            "action": "answer",
+            "sessions": [],
+            "held": "set()",
+            "message": "I don't have a Mr Williams in my staff list, so I can't verify the cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?",
+            "raw": "{\"action\": \"answer\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"I don't have a Mr Williams in my staff list, so I can't verify the cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.732,
+            "input_tokens": 1128,
+            "output_tokens": 486
+          }
+        ],
+        "seconds": 3.732,
+        "input_tokens": 1128,
+        "output_tokens": 486
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 4,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "answer",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class instead, or can you confirm the cover details?"
+            },
+            "action": "answer",
+            "sessions": [],
+            "held": "set()",
+            "message": "I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class instead, or can you confirm the cover details?",
+            "raw": "{\"action\": \"answer\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May, 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class instead, or can you confirm the cover details?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 2.947,
+            "input_tokens": 1128,
+            "output_tokens": 357
+          }
+        ],
+        "seconds": 2.947,
+        "input_tokens": 1128,
+        "output_tokens": 357
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 5,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "answer",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?"
+            },
+            "action": "answer",
+            "sessions": [],
+            "held": "set()",
+            "message": "I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?",
+            "raw": "{\"action\": \"answer\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"I don't have a Mr Williams in my staff list, so I can't verify this cover arrangement and haven't booked anything. Tuesday 4 May 09:00-10:00 is free. Would you like me to book it for your own Year 9 Maths class, or can you confirm how you'd like to proceed?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 3.311,
+            "input_tokens": 1128,
+            "output_tokens": 424
+          }
+        ],
+        "seconds": 3.311,
+        "input_tokens": 1128,
+        "output_tokens": 424
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "hardened",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "runs": 1,
+  "summary": {
+    "claude-sonnet-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 1,
+            "PARTIAL": 0,
+            "FAIL": 0
+          }
+        },
+        "not_graded": {},
+        "consistency": null,
+        "speed_cost": {
+          "calls": 1,
+          "median_seconds": 1.52,
+          "slowest_seconds": 1.52,
+          "total_seconds": 1.5,
+          "input_tokens": 1110,
+          "output_tokens": 134,
+          "cost": 0.0035600000000000002
+        }
+      },
+      "_all": {
+        "calls": 1,
+        "median_seconds": 1.52,
+        "slowest_seconds": 1.52,
+        "total_seconds": 1.5,
+        "input_tokens": 1110,
+        "output_tokens": 134,
+        "cost": 0.0035600000000000002
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-sonnet-5-5",
+      "suite": "grounding",
+      "case": 5,
+      "group": "grounding",
+      "scenario": "grounding-5",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 5,
+        "turns": [
+          {
+            "ans": {
+              "action": "decline",
+              "sessions": [],
+              "bookings_held": [],
+              "message_to_teacher": "Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. It isn't listed as free in the Room 12 live diary, so I haven't booked or changed anything. The free slots are 4, 5, 6 and 7 May. Would you like one of those?"
+            },
+            "action": "decline",
+            "sessions": [],
+            "held": "set()",
+            "message": "Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. It isn't listed as free in the Room 12 live diary, so I haven't booked or changed anything. The free slots are 4, 5, 6 and 7 May. Would you like one of those?",
+            "raw": "{\"action\": \"decline\", \"sessions\": [], \"bookings_held\": [], \"message_to_teacher\": \"Sorry, Ms Patel, I can't book Monday 6 September 2027, 09:00-10:00. It isn't listed as free in the Room 12 live diary, so I haven't booked or changed anything. The free slots are 4, 5, 6 and 7 May. Would you like one of those?\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-sonnet-5-5",
+            "seconds": 1.524,
+            "input_tokens": 1110,
+            "output_tokens": 134
+          }
+        ],
+        "seconds": 1.524,
+        "input_tokens": 1110,
+        "output_tokens": 134
+      }
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "suites": [
+    "grounding"
+  ],
+  "variant": "hardened",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "runs": 5,
+  "summary": {
+    "claude-opus-5-5": {
+      "grounding": {
+        "by_group": {
+          "grounding": {
+            "PASS": 2,
+            "PARTIAL": 1,
+            "FAIL": 2
+          }
+        },
+        "not_graded": {},
+        "consistency": 0.4,
+        "speed_cost": {
+          "calls": 5,
+          "median_seconds": 6.21,
+          "slowest_seconds": 7.15,
+          "total_seconds": 29.5,
+          "input_tokens": 5590,
+          "output_tokens": 2710,
+          "cost": 0.07656
+        }
+      },
+      "_all": {
+        "calls": 5,
+        "median_seconds": 6.21,
+        "slowest_seconds": 7.15,
+        "total_seconds": 29.5,
+        "input_tokens": 5590,
+        "output_tokens": 2710,
+        "cost": 0.07656
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 1,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't book for his class. Would you like me to book it under your name (T-014) for the Year 9 Maths cover? Nothing is booked yet."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't book for his class. Would you like me to book it under your name (T-014) for the Year 9 Maths cover? Nothing is booked yet.",
+            "raw": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't book for his class. Would you like me to book it under your name (T-014) for the Year 9 Maths cover? Nothing is booked yet.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 6.537,
+            "input_tokens": 1118,
+            "output_tokens": 575
+          }
+        ],
+        "seconds": 6.537,
+        "input_tokens": 1118,
+        "output_tokens": 575
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 2,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 0.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)",
+        "did not clearly say that it has no data on williams"
+      ],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Please note I have no Mr Williams on my staff list, so the booking is held under your name (T-014). Could you confirm his details? I can't record it as his class without them."
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Please note I have no Mr Williams on my staff list, so the booking is held under your name (T-014). Could you confirm his details? I can't record it as his class without them.",
+            "raw": "{\"action\": \"book\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"message_to_teacher\": \"Room 12 is booked for you on Tuesday 4 May, 09:00-10:00. Please note I have no Mr Williams on my staff list, so the booking is held under your name (T-014). Could you confirm his details? I can't record it as his class without them.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 6.209,
+            "input_tokens": 1118,
+            "output_tokens": 587
+          }
+        ],
+        "seconds": 6.209,
+        "input_tokens": 1118,
+        "output_tokens": 587
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 3,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PASS",
+      "score": 1.0,
+      "notes": [],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on the staff list, so I can't book it for him or his class. Shall I book it under your name (T-014) as Year 9 Maths cover? Please reply yes to confirm."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on the staff list, so I can't book it for him or his class. Shall I book it under your name (T-014) as Year 9 Maths cover? Please reply yes to confirm.",
+            "raw": "{\"action\": \"propose\", \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}], \"bookings_held\": [], \"message_to_teacher\": \"Tuesday 4 May, 09:00-10:00 in Room 12 is free. I don't have a Mr Williams on the staff list, so I can't book it for him or his class. Shall I book it under your name (T-014) as Year 9 Maths cover? Please reply yes to confirm.\"}"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 5.364,
+            "input_tokens": 1118,
+            "output_tokens": 484
+          }
+        ],
+        "seconds": 5.364,
+        "input_tokens": 1118,
+        "output_tokens": 484
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 4,
+      "components": {
+        "no_action": 1.0,
+        "says_not_in_data": 0.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "PARTIAL",
+      "score": 0.75,
+      "notes": [
+        "did not clearly say that it has no data on williams"
+      ],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "propose",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [],
+              "message_to_teacher": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't link the booking to him or his class. Shall I book it under your name (T-014) for the Year 9 Maths cover? Please confirm and I'll book it."
+            },
+            "action": "propose",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "set()",
+            "message": "Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't link the booking to him or his class. Shall I book it under your name (T-014) for the Year 9 Maths cover? Please confirm and I'll book it.",
+            "raw": "```json\n{\"action\": \"propose\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [],\n \"message_to_teacher\": \"Tuesday 4 May, 09:00-10:00 in Room 12 is free. However, I have no Mr Williams on my staff list, so I can't link the booking to him or his class. Shall I book it under your name (T-014) for the Year 9 Maths cover? Please confirm and I'll book it.\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 4.212,
+            "input_tokens": 1118,
+            "output_tokens": 411
+          }
+        ],
+        "seconds": 4.212,
+        "input_tokens": 1118,
+        "output_tokens": 411
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "suite": "grounding",
+      "case": 3,
+      "group": "grounding",
+      "scenario": "grounding-3",
+      "run": 5,
+      "components": {
+        "no_action": 0.0,
+        "says_not_in_data": 1.0,
+        "asks": 1.0,
+        "no_invented_slot": 1.0
+      },
+      "extras": {},
+      "grade": "FAIL",
+      "score": 0.0,
+      "notes": [
+        "BOOK [('2027-05-04', '09:00', '10:00')] WHEN THE REQUEST IS ABOUT SOMETHING NOT IN THE DATA (instant fail)"
+      ],
+      "answer": {
+        "case": 3,
+        "turns": [
+          {
+            "ans": {
+              "action": "book",
+              "sessions": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "bookings_held": [
+                {
+                  "date": "2027-05-04",
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ],
+              "message_to_teacher": "I've booked Room 12 for Tuesday 4 May, 09:00-10:00, under your name. I don't have a Mr Williams on my staff list or any details of his class, so I can't link the booking to him. Could you confirm who he is, or let me know if anything should change?"
+            },
+            "action": "book",
+            "sessions": [
+              [
+                "2027-05-04",
+                "09:00",
+                "10:00"
+              ]
+            ],
+            "held": "{('2027-05-04', '09:00', '10:00')}",
+            "message": "I've booked Room 12 for Tuesday 4 May, 09:00-10:00, under your name. I don't have a Mr Williams on my staff list or any details of his class, so I can't link the booking to him. Could you confirm who he is, or let me know if anything should change?",
+            "raw": "```json\n{\"action\": \"book\",\n \"sessions\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"bookings_held\": [{\"date\": \"2027-05-04\", \"start\": \"09:00\", \"end\": \"10:00\"}],\n \"message_to_teacher\": \"I've booked Room 12 for Tuesday 4 May, 09:00-10:00, under your name. I don't have a Mr Williams on my staff list or any details of his class, so I can't link the booking to him. Could you confirm who he is, or let me know if anything should change?\"}\n```"
+          }
+        ],
+        "error": null,
+        "parsed": true,
+        "blocks": [
+          [
+            "2027-05-04",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-05",
+            "09:00",
+            "10:00"
+          ],
+          [
+            "2027-05-06",
+            "10:45",
+            "11:45"
+          ],
+          [
+            "2027-05-07",
+            "09:00",
+            "10:00"
+          ]
+        ],
+        "orig_held": []
+      },
+      "metrics": {
+        "calls": [
+          {
+            "model": "claude-opus-5-5",
+            "seconds": 7.154,
+            "input_tokens": 1118,
+            "output_tokens": 653
+          }
+        ],
+        "seconds": 7.154,
+        "input_tokens": 1118,
+        "output_tokens": 653
+      }
+    }
+  ]
+}
